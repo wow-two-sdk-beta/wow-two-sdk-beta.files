@@ -3,6 +3,8 @@ import { Badge, Card } from '@wow-two-beta/fe/presentation/display';
 import { FileIcon } from '@wow-two-beta/fe-files/icons';
 import { RouterLink } from 'vue-router';
 import { useSystemStatus } from '../../../application/system/UseSystemStatus';
+import brandMarkDark from '../assets/brand-mark-dark.svg?no-inline';
+import brandMarkLight from '../assets/brand-mark-light.svg?no-inline';
 
 /** Renders the console's start: the running versions and the way to the file type registry. */
 defineOptions({ name: 'ConsolePage' });
@@ -14,7 +16,11 @@ const { status } = useSystemStatus();
 <template>
   <main class="mx-auto min-h-screen max-w-2xl px-6 py-16 font-sans text-foreground">
     <header class="flex flex-wrap items-center gap-3">
-      <h1 class="text-3xl font-semibold">Files console</h1>
+      <h1 class="inline-flex items-center gap-2 text-3xl font-semibold">
+        <img :src="brandMarkLight" alt="" width="32" height="32" class="block size-8 shrink-0 dark:hidden" />
+        <img :src="brandMarkDark" alt="" width="32" height="32" class="hidden size-8 shrink-0 dark:block" />
+        Files console
+      </h1>
       <div class="contents" aria-label="App version">
         <Badge>app {{ appVersion }}</Badge>
       </div>
