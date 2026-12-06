@@ -46,7 +46,7 @@
 | `packages/Server` | `MapFilesDelivery()`: signed `/f` and public `/m` routes; later share and request routes, upload protocols, admin API |
 | `packages/Testing` | the conformance suite of every Files broker and byte samples |
 | `service/Files.Api` | the deployable host: the module, the HTTP mirror (`Files/Controllers`), auth (`Auth/`), delivery routes, the hosted pages |
-| `tests/Files.Tests.{Unit,Integration,E2E,Conformance,Migrations}` | the test tiers |
+| `tests/Files.Tests.{Unit,Architecture,Integration,E2E,Conformance,Migrations}` | the test tiers |
 
 ### `codebase/files.frontend-services/`
 | Project | What it is |

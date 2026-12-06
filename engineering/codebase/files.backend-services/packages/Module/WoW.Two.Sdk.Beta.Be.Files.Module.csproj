@@ -29,6 +29,7 @@
 
   <ItemGroup>
     <InternalsVisibleTo Include="Files.Tests.Unit" />
+    <InternalsVisibleTo Include="Files.Tests.Architecture" />
     <InternalsVisibleTo Include="Files.Tests.Integration" />
     <InternalsVisibleTo Include="Files.Tests.Conformance" />
     <InternalsVisibleTo Include="Files.Api" />

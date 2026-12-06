@@ -13,6 +13,7 @@
     <Project Path="service/Files.Api/Files.Api.csproj" />
   </Folder>
   <Folder Name="/Tests/">
+    <Project Path="tests/Files.Tests.Architecture/Files.Tests.Architecture.csproj" />
     <Project Path="tests/Files.Tests.Conformance/Files.Tests.Conformance.csproj" />
     <Project Path="tests/Files.Tests.E2E/Files.Tests.E2E.csproj" />
     <Project Path="tests/Files.Tests.Integration/Files.Tests.Integration.csproj" />
