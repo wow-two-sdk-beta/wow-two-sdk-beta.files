@@ -1,6 +1,6 @@
 # wow-two-sdk-beta.files — Backlog
 
-*Last updated: 2026-11-10*
+*Last updated: 2026-12-07*
 
 Every unbuilt item, grouped; top of each group = next. Shipped work lives in [`version-track/`](version-track/).
 Shape: wow-two-ws/conventions/planning/version-track/version-track.md
@@ -244,6 +244,7 @@ Shape: wow-two-ws/conventions/planning/version-track/version-track.md
 
 | Item | Type | Notes |
 |---|---|---|
+| Review the name and interfaces of `FileContentSpec` | analysis | Choose a clearer name for the in-memory file payload and define its own interfaces in Files.Abstractions. Account for the streamed read shape and existing SCFD consumers. |
 | Rename Files to a better product name: repo, packages, image, catalog and every consumer | engineering | Later; the developer, 2026-11-09, as Harvester was renamed |
 
 ## Operations and compliance

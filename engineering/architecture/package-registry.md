@@ -11,7 +11,7 @@
 
 | Package | Layer | References | Heavy deps | Forms | State | Consumers |
 |---|---|---|---|---|---|---|
-| `WoW2.Sdk.Beta.Be.Files.Abstractions` | contract | the kernel `WoW2.Sdk.Beta.Be.Abstractions` only; no framework reference | none | all | contract skeleton | product Domain and Application projects |
+| `WoW2.Sdk.Beta.Be.Files.Abstractions` | contract | the kernel `WoW2.Sdk.Beta.Be.Abstractions` only; no framework reference | none | all | brokers, file models and `FileContentSpec` for declaring file bytes | product Domain and Application projects |
 | `WoW2.Sdk.Beta.Be.Files.Formats` | edge | Abstractions | none | all | types, detection, mismatch check, safe names | Module, upload checks in any product, `fe-files/icons` (by its registry) |
 | `WoW2.Sdk.Beta.Be.Files.Module` | forms | Abstractions, Formats, core | none | 1 | uploads, store, references, URLs, audit, delivery seam, sweep | products on Form 1, `service/Files.Api` |
 | `WoW2.Sdk.Beta.Be.Files.Client` | forms | Abstractions, core | none | 2, 3 | every broker by key or token | products on an owner instance or the shared host |
