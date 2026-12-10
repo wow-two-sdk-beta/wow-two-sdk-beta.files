@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Files.Module.Persistence;
+namespace WoD.Sdk.Beta.Be.Files.Module.Persistence;
 
 /// <summary>Represents one tenant's copy of some bytes, shared by every file with the same SHA-256.</summary>
 internal sealed class FileBlobEntity

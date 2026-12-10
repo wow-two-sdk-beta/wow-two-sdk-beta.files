@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Files;
+namespace WoD.Sdk.Beta.Be.Files;
 
 /// <summary>Holds the limits every form of the Files contract applies.</summary>
 public static class FilesConstants

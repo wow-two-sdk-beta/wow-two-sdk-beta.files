@@ -1,4 +1,4 @@
-# wow-two-sdk-beta.files — Product Context
+# wod-sdk-beta.files — Product Context
 
 *Last updated: 2026-11-08*
 
@@ -9,8 +9,8 @@
 The repo is public on GitHub since 2026-10-27, with the `main-guard` ruleset, scaffolded from the domain template. v0.1
 (File store) is built and in verification: file types and icons, tenant-scoped deduplicated storage, references,
 signed and public delivery, the HTTP API with key and token callers, the audit trail; the template's sample is gone.
-The image releases from `main`. CI published the packages first on 2026-10-27: NuGet `WoW2.Sdk.Beta.Be.Files.*`
-`10.0.0-beta` and npm `@wow-two-beta/fe-files` `0.0.2`, both through trusted publishing.
+The image releases from `main`. CI published the packages first on 2026-10-27: NuGet `WoD.Sdk.Beta.Be.Files.*`
+`10.0.0-beta` and npm `@wod-beta/fe-files` `0.0.2`, both through trusted publishing.
 
 ## Active tasks
 
@@ -32,8 +32,8 @@ The image releases from `main`. CI published the packages first on 2026-10-27: N
 - 2026-10-21 — build File Storage in three forms; Ocharo first.
 - 2026-10-25 — one instance per owner; a file lives while any record references it.
 - 2026-10-26 — its own domain repo: one files domain covering storage, server, formats, compression, images,
-  documents, video and icons; name `files`, org `wow-two-sdk-beta`.
-- 2026-10-26 — one image with three roles; a shared files host beside owner instances; WoW2 and Ocharo start on it.
+  documents, video and icons; name `files`, org `wod-sdk-beta`.
+- 2026-10-26 — one image with three roles; a shared files host beside owner instances; WoD and Ocharo start on it.
 - 2026-10-26 — D7: files go out publicly through share links behind gates.
 - 2026-10-26 — Identity: offline token validation, client credentials, token exchange in P2; contracts C1–C15, kept as
   contracts until the final integration.

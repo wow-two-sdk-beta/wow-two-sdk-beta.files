@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Files.Audit;
+namespace WoD.Sdk.Beta.Be.Files.Audit;
 
 /// <summary>Refers to how an audited call ended.</summary>
 public enum FileAuditOutcome

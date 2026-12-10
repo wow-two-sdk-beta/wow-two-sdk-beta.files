@@ -1,7 +1,7 @@
-using WoW.Two.Sdk.Beta.Be.Files.Module.Persistence;
-using WoW.Two.Sdk.Beta.Be.Files.Store;
+using WoD.Sdk.Beta.Be.Files.Module.Persistence;
+using WoD.Sdk.Beta.Be.Files.Store;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Module.Store;
+namespace WoD.Sdk.Beta.Be.Files.Module.Store;
 
 /// <summary>Maps a stored file row, with its variant rows, to the contract's <see cref="FileModel"/>.</summary>
 internal static class FileEntityMapper

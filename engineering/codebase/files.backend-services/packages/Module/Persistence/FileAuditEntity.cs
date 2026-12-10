@@ -1,6 +1,6 @@
-using WoW.Two.Sdk.Beta.Be.Files.Audit;
+using WoD.Sdk.Beta.Be.Files.Audit;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Module.Persistence;
+namespace WoD.Sdk.Beta.Be.Files.Module.Persistence;
 
 /// <summary>Represents one audited call on a tenant's file.</summary>
 internal sealed class FileAuditEntity

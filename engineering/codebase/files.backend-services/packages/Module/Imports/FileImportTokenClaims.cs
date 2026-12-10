@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Files.Module.Imports;
+namespace WoD.Sdk.Beta.Be.Files.Module.Imports;
 
 /// <summary>Represents what a valid import token says.</summary>
 /// <param name="ImportId">The import it reaches.</param>

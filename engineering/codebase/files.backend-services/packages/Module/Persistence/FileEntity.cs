@@ -1,6 +1,6 @@
-using WoW.Two.Sdk.Beta.Be.Files.Store;
+using WoD.Sdk.Beta.Be.Files.Store;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Module.Persistence;
+namespace WoD.Sdk.Beta.Be.Files.Module.Persistence;
 
 /// <summary>Represents one stored file — the row an upload creates.</summary>
 internal sealed class FileEntity

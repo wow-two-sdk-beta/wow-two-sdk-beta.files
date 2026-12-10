@@ -1,6 +1,6 @@
-using WoW.Two.Sdk.Beta.Be.Identity.CurrentPrincipal;
+using WoD.Sdk.Beta.Be.Identity.CurrentPrincipal;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Module.Callers;
+namespace WoD.Sdk.Beta.Be.Files.Module.Callers;
 
 /// <summary>Represents who a Files call acts for: the tenant whose files it sees, and the subject, issuer, organization,
 /// app and actor it stamps on new files and audit rows.</summary>

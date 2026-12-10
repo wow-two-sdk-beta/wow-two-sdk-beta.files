@@ -1,7 +1,7 @@
-using WoW.Two.Sdk.Beta.Be.Files.Store;
-using WoW.Two.Sdk.Beta.Be.Foundation.Results;
+using WoD.Sdk.Beta.Be.Files.Store;
+using WoD.Sdk.Beta.Be.Foundation.Results;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.References;
+namespace WoD.Sdk.Beta.Be.Files.References;
 
 /// <summary>Integrates Files references — which records use a file — in process or over the service.</summary>
 /// <remarks>A file with no reference and no expiry is an orphan; the sweep purges it after retention.</remarks>

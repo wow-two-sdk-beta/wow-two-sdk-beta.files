@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Files;
+namespace WoD.Sdk.Beta.Be.Files;
 
 /// <summary>Holds the permissions a person needs beside the app's scope (<see cref="FilesScopeConstants"/>). Each
 /// tenant's Identity grants them to its roles, and keeps only these in a token for Files (its <c>files</c> permission

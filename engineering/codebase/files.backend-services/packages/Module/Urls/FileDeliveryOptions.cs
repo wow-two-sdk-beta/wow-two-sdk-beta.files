@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Files.Module.Urls;
+namespace WoD.Sdk.Beta.Be.Files.Module.Urls;
 
 /// <summary>Holds where files are served and the key that signs private file URLs.</summary>
 /// <remarks>Issuing a URL needs both <see cref="BaseUrl"/> and <see cref="SigningKey"/>; a host that never issues one

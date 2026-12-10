@@ -3,7 +3,7 @@ using Microsoft.Extensions.Hosting;
 using Microsoft.Extensions.Logging;
 using Microsoft.Extensions.Options;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Module.Sweeps;
+namespace WoD.Sdk.Beta.Be.Files.Module.Sweeps;
 
 /// <summary>Runs the sweep every <see cref="FilesModuleOptions.SweepInterval"/> for as long as the host lives; a zero
 /// interval leaves it idle.</summary>

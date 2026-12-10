@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Files.Formats.Types;
+namespace WoD.Sdk.Beta.Be.Files.Formats.Types;
 
 /// <summary>Refers to how a file's leading bytes compare with a signature.</summary>
 public enum FileSignatureMatch

@@ -1,8 +1,8 @@
-# wow-two-sdk-beta.files — Engineering Rules
+# wod-sdk-beta.files — Engineering Rules
 
 *Last updated: 2026-10-26*
 
-> Working rules for agents in this repo — repo-specific deltas only. Shared rules: wow-two-ws/conventions/.
+> Working rules for agents in this repo — repo-specific deltas only. Shared rules: wod-ws/conventions/.
 
 - read the active version doc and the backlog before planning work; the analysis in `engineering/research/` is
   evidence, not the plan.

@@ -1,9 +1,9 @@
 using Microsoft.EntityFrameworkCore;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Blobs;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Persistence;
-using WoW.Two.Sdk.Beta.Be.Storage.Core;
+using WoD.Sdk.Beta.Be.Files.Module.Blobs;
+using WoD.Sdk.Beta.Be.Files.Module.Persistence;
+using WoD.Sdk.Beta.Be.Storage.Core;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Module.Store;
+namespace WoD.Sdk.Beta.Be.Files.Module.Store;
 
 /// <summary>Stores a tenant's bytes once under their content-hash key: reuses the tenant's copy, or saves the bytes and
 /// adds their <see cref="FileBlobEntity"/> to the pending save.</summary>

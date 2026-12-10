@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Files.Urls;
+namespace WoD.Sdk.Beta.Be.Files.Urls;
 
 /// <summary>Describes a signed URL to issue.</summary>
 public sealed record UrlSpec

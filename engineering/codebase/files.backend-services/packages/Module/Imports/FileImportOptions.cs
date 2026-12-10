@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Files.Module.Imports;
+namespace WoD.Sdk.Beta.Be.Files.Module.Imports;
 
 /// <summary>Holds the settings of imports; the service binds them from <c>Files:Imports</c>.</summary>
 public sealed class FileImportOptions

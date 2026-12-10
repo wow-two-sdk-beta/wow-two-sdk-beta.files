@@ -1,11 +1,11 @@
 using AwesomeAssertions;
 using Files.Tests.Lanes;
 using Microsoft.Extensions.DependencyInjection;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Callers;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Imports;
-using WoW.Two.Sdk.Beta.Be.Files.Store;
-using WoW.Two.Sdk.Beta.Be.Foundation.Errors;
-using WoW.Two.Sdk.Beta.Be.Foundation.Results;
+using WoD.Sdk.Beta.Be.Files.Module.Callers;
+using WoD.Sdk.Beta.Be.Files.Module.Imports;
+using WoD.Sdk.Beta.Be.Files.Store;
+using WoD.Sdk.Beta.Be.Foundation.Errors;
+using WoD.Sdk.Beta.Be.Foundation.Results;
 using static Files.Tests.Integration.Imports.ImportsHarness;
 
 namespace Files.Tests.Integration.Imports;

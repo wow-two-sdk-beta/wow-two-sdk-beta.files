@@ -1,6 +1,6 @@
-using WoW.Two.Sdk.Beta.Be.Files.Store;
+using WoD.Sdk.Beta.Be.Files.Store;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Uploads;
+namespace WoD.Sdk.Beta.Be.Files.Uploads;
 
 /// <summary>Describes a file to upload; the app policy decides what is accepted.</summary>
 public sealed record UploadSpec

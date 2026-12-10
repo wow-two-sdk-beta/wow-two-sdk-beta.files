@@ -3,7 +3,7 @@ using System.IO.Compression;
 using System.Security.Cryptography;
 using System.Text;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Testing.Files;
+namespace WoD.Sdk.Beta.Be.Files.Testing.Files;
 
 /// <summary>Holds small byte samples that carry real magic bytes, for upload tests, and real images for variant tests.</summary>
 public static class FilesSamples

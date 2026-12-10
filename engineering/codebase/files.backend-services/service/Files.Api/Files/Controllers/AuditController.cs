@@ -1,16 +1,16 @@
 using Files.Api.Auth;
 using Files.Application.Audit.Queries;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Callers;
-using WoW.Two.Sdk.Beta.Be.Mediator;
+using WoD.Sdk.Beta.Be.Files.Module.Callers;
+using WoD.Sdk.Beta.Be.Mediator;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Files.Api.Files.Mappers;
-using WoW.Two.Sdk.Beta.Be.Files;
-using WoW.Two.Sdk.Beta.Be.Files.Audit;
-using WoW.Two.Sdk.Beta.Be.Files.Store;
-using WoW.Two.Sdk.Beta.Be.Foundation.Errors;
-using WoW.Two.Sdk.Beta.Be.Web.Contracts;
-using WoW.Two.Sdk.Beta.Be.Web.ExceptionHandling.Extensions;
+using WoD.Sdk.Beta.Be.Files;
+using WoD.Sdk.Beta.Be.Files.Audit;
+using WoD.Sdk.Beta.Be.Files.Store;
+using WoD.Sdk.Beta.Be.Foundation.Errors;
+using WoD.Sdk.Beta.Be.Web.Contracts;
+using WoD.Sdk.Beta.Be.Web.ExceptionHandling.Extensions;
 
 namespace Files.Api.Files.Controllers;
 

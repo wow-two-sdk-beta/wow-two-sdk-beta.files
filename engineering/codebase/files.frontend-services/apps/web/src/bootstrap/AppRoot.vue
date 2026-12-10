@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { RouteAnnouncer } from '@wow-two-beta/fe/router';
+import { RouteAnnouncer } from '@wod-beta/fe/router';
 import { RouterView } from 'vue-router';
 
 /** Composes the Files service's one app: its hosted pages and its console, each a route. */

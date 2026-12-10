@@ -16,7 +16,7 @@ Release helpers `publish-packages.yml` calls; each runs from anywhere in the rep
 | Artifact | Line | Tag | Workflow |
 |---|---|---|---|
 | NuGet family | `10.y.z-beta` | `be-v{version}` | `publish-packages.yml`, job `be` |
-| `@wow-two-beta/fe-files` | `0.0.z` | `fe-v{version}` | `publish-packages.yml`, job `fe` |
+| `@wod-beta/fe-files` | `0.0.z` | `fe-v{version}` | `publish-packages.yml`, job `fe` |
 | `files` image | `X.Y.Z` | `vX.Y.Z` | `publish-docker-image.yml` |
 
 - A job runs only when its sources changed since its newest tag; the tag is pushed before the publish.

@@ -1,7 +1,7 @@
 using Microsoft.EntityFrameworkCore;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Persistence;
+using WoD.Sdk.Beta.Be.Files.Module.Persistence;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Module.Variants;
+namespace WoD.Sdk.Beta.Be.Files.Module.Variants;
 
 /// <summary>Reads files' variant rows, for the models the brokers return and the URLs they issue.</summary>
 internal sealed class FileVariantReader(FilesDbContext db)

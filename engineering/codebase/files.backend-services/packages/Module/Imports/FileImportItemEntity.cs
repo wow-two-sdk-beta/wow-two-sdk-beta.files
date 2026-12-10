@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Files.Module.Imports;
+namespace WoD.Sdk.Beta.Be.Files.Module.Imports;
 
 /// <summary>Represents one moved file: a source key and the file it became.</summary>
 internal sealed class FileImportItemEntity

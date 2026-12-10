@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Files.Formats.Types;
+namespace WoD.Sdk.Beta.Be.Files.Formats.Types;
 
 /// <summary>Represents one magic-byte signature of a file type: parts at fixed offsets that must all match.</summary>
 public sealed record FileSignatureModel

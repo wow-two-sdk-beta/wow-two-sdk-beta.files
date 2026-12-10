@@ -1,6 +1,6 @@
 using System.Text.Json.Serialization;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Store;
+namespace WoD.Sdk.Beta.Be.Files.Store;
 
 /// <summary>Classifies a file for its icon, its preview and its policy group; the file-type registry assigns it.</summary>
 /// <remarks>The wire and the registry name a kind in kebab case: <c>raw-photo</c>, <c>disk-image</c>, <c>model-3d</c>.</remarks>

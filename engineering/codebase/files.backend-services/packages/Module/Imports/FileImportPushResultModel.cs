@@ -1,6 +1,6 @@
-using WoW.Two.Sdk.Beta.Be.Files.Store;
+using WoD.Sdk.Beta.Be.Files.Store;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Module.Imports;
+namespace WoD.Sdk.Beta.Be.Files.Module.Imports;
 
 /// <summary>Represents the answer to a push.</summary>
 /// <param name="FileId">The file the key became.</param>

@@ -1,6 +1,6 @@
 using AwesomeAssertions;
 using Files.Tests.Lanes;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Sweeps;
+using WoD.Sdk.Beta.Be.Files.Module.Sweeps;
 using static Files.Tests.Integration.Files.ModuleHarness;
 
 namespace Files.Tests.Integration.Files;

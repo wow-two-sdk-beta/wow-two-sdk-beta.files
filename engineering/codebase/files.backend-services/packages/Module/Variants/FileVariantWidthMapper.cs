@@ -1,8 +1,8 @@
-using WoW.Two.Sdk.Beta.Be.Files.Formats.Types;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Policies;
-using WoW.Two.Sdk.Beta.Be.Files.Store;
+using WoD.Sdk.Beta.Be.Files.Formats.Types;
+using WoD.Sdk.Beta.Be.Files.Module.Policies;
+using WoD.Sdk.Beta.Be.Files.Store;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Module.Variants;
+namespace WoD.Sdk.Beta.Be.Files.Module.Variants;
 
 /// <summary>Decides which variants an upload gets and which one a URL serves: never wider than the source, the
 /// narrowest at least as wide as asked, else the widest.</summary>

@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Files.Store;
+namespace WoD.Sdk.Beta.Be.Files.Store;
 
 /// <summary>Represents one stored file's metadata.</summary>
 public sealed record FileModel

@@ -1,10 +1,10 @@
-using WoW.Two.Sdk.Beta.Be.Files.Audit;
-using WoW.Two.Sdk.Beta.Be.Files.References;
-using WoW.Two.Sdk.Beta.Be.Files.Store;
-using WoW.Two.Sdk.Beta.Be.Files.Uploads;
-using WoW.Two.Sdk.Beta.Be.Files.Urls;
+using WoD.Sdk.Beta.Be.Files.Audit;
+using WoD.Sdk.Beta.Be.Files.References;
+using WoD.Sdk.Beta.Be.Files.Store;
+using WoD.Sdk.Beta.Be.Files.Uploads;
+using WoD.Sdk.Beta.Be.Files.Urls;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Testing.Files;
+namespace WoD.Sdk.Beta.Be.Files.Testing.Files;
 
 /// <summary>Represents one caller's view of a Files implementation: the brokers as one tenant reaches them.</summary>
 /// <param name="Uploads">The upload broker.</param>

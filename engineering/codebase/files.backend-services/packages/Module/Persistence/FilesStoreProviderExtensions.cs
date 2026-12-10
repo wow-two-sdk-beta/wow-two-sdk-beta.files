@@ -1,14 +1,14 @@
 using Microsoft.EntityFrameworkCore;
 using Npgsql;
 using Npgsql.EntityFrameworkCore.PostgreSQL.Infrastructure;
-using WoW.Two.Sdk.Beta.Be.Data.EntityFrameworkCore.Postgres;
-using WoW.Two.Sdk.Beta.Be.Data.EntityFrameworkCore.Sqlite;
-using WoW.Two.Sdk.Beta.Be.Data.Migrations.Bespoke;
-using WoW.Two.Sdk.Beta.Be.Files.Audit;
-using WoW.Two.Sdk.Beta.Be.Files.Store;
-using WoW.Two.Sdk.Beta.Be.Foundation.Naming;
+using WoD.Sdk.Beta.Be.Data.EntityFrameworkCore.Postgres;
+using WoD.Sdk.Beta.Be.Data.EntityFrameworkCore.Sqlite;
+using WoD.Sdk.Beta.Be.Data.Migrations.Bespoke;
+using WoD.Sdk.Beta.Be.Files.Audit;
+using WoD.Sdk.Beta.Be.Files.Store;
+using WoD.Sdk.Beta.Be.Foundation.Naming;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Module.Persistence;
+namespace WoD.Sdk.Beta.Be.Files.Module.Persistence;
 
 /// <summary>Points <see cref="FilesDbContext"/> at the store's engine: Npgsql with the module's native enums, or SQLite.</summary>
 internal static class FilesStoreProviderExtensions

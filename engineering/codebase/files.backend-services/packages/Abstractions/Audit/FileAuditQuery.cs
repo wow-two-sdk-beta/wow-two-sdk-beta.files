@@ -1,6 +1,6 @@
-using WoW.Two.Sdk.Beta.Be.Files.Store;
+using WoD.Sdk.Beta.Be.Files.Store;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Audit;
+namespace WoD.Sdk.Beta.Be.Files.Audit;
 
 /// <summary>Filters and pages the audit trail; every filter is optional.</summary>
 public sealed record FileAuditQuery

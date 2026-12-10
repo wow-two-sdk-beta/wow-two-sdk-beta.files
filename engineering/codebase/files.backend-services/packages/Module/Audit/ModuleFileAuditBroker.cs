@@ -1,14 +1,14 @@
 using System.Globalization;
 using Microsoft.EntityFrameworkCore;
-using WoW.Two.Sdk.Beta.Be.Files.Audit;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Blobs;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Callers;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Persistence;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Store;
-using WoW.Two.Sdk.Beta.Be.Files.Store;
-using WoW.Two.Sdk.Beta.Be.Foundation.Results;
+using WoD.Sdk.Beta.Be.Files.Audit;
+using WoD.Sdk.Beta.Be.Files.Module.Blobs;
+using WoD.Sdk.Beta.Be.Files.Module.Callers;
+using WoD.Sdk.Beta.Be.Files.Module.Persistence;
+using WoD.Sdk.Beta.Be.Files.Module.Store;
+using WoD.Sdk.Beta.Be.Files.Store;
+using WoD.Sdk.Beta.Be.Foundation.Results;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Module.Audit;
+namespace WoD.Sdk.Beta.Be.Files.Module.Audit;
 
 /// <summary>Integrates the in-process audit trail of the caller's tenant.</summary>
 internal sealed class ModuleFileAuditBroker(FilesDbContext db, IFilesCallerService callers) : IFileAuditBroker

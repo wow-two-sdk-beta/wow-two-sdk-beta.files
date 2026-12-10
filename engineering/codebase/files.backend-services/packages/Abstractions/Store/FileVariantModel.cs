@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Files.Store;
+namespace WoD.Sdk.Beta.Be.Files.Store;
 
 /// <summary>Represents one image variant of a file: a resized copy made on upload at one of the app policy's widths.</summary>
 /// <remarks>A variant goes with its source: it is served while the source is, and deleted, restored and purged with it.</remarks>

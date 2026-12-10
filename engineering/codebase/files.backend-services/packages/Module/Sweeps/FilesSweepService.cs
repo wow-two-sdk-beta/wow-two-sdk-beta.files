@@ -1,9 +1,9 @@
 using Microsoft.EntityFrameworkCore;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Blobs;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Persistence;
-using WoW.Two.Sdk.Beta.Be.Storage.Core;
+using WoD.Sdk.Beta.Be.Files.Module.Blobs;
+using WoD.Sdk.Beta.Be.Files.Module.Persistence;
+using WoD.Sdk.Beta.Be.Storage.Core;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Module.Sweeps;
+namespace WoD.Sdk.Beta.Be.Files.Module.Sweeps;
 
 /// <summary>Purges file rows past their purge or orphan time or expired with no reference, with their references and
 /// variants, then the bytes no file or variant uses that no upload touched in the last hour; each blob is deleted under

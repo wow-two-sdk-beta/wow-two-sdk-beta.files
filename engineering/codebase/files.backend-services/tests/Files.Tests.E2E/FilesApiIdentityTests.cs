@@ -2,10 +2,10 @@ using System.Net;
 using System.Net.Http.Headers;
 using AwesomeAssertions;
 using Microsoft.Extensions.DependencyInjection;
-using WoW.Two.Sdk.Beta.Be.Files;
-using WoW.Two.Sdk.Beta.Be.Identity.Core.Signals;
-using WoW.Two.Sdk.Beta.Be.Identity.Testing;
-using WoW.Two.Sdk.Beta.Be.Messaging.Buses;
+using WoD.Sdk.Beta.Be.Files;
+using WoD.Sdk.Beta.Be.Identity.Core.Signals;
+using WoD.Sdk.Beta.Be.Identity.Testing;
+using WoD.Sdk.Beta.Be.Messaging.Buses;
 
 namespace Files.Tests.E2E;
 

@@ -1,4 +1,4 @@
-# WoW2.Sdk.Beta.Be.Files.Server
+# WoD.Sdk.Beta.Be.Files.Server
 
 The Files server role over the Files module.
 
@@ -11,7 +11,7 @@ The Files server role over the Files module.
 A product that runs Form 1 maps the routes in its own host; the `files` service image maps them for Forms 2 and 3.
 
 ```bash
-dotnet add package WoW2.Sdk.Beta.Be.Files.Server --prerelease
+dotnet add package WoD.Sdk.Beta.Be.Files.Server --prerelease
 ```
 
-Source: https://github.com/wow-two-sdk-beta/wow-two-sdk-beta.files
+Source: https://github.com/wod-sdk-beta/wod-sdk-beta.files

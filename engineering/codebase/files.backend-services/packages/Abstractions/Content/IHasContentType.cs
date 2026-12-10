@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Files.Content;
+namespace WoD.Sdk.Beta.Be.Files.Content;
 
 /// <summary>Defines access to a file's content type.</summary>
 public interface IHasContentType

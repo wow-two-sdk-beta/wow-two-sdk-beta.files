@@ -1,7 +1,7 @@
 using AwesomeAssertions;
-using WoW.Two.Sdk.Beta.Be.Files.Formats.Types;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Policies;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Variants;
+using WoD.Sdk.Beta.Be.Files.Formats.Types;
+using WoD.Sdk.Beta.Be.Files.Module.Policies;
+using WoD.Sdk.Beta.Be.Files.Module.Variants;
 
 namespace Files.Tests.Unit.Variants;
 

@@ -1,13 +1,13 @@
 using Files.Application.Status.Queries;
 using Files.Infrastructure.Status.QueryHandlers;
-using WoW.Two.Sdk.Beta.Be.Foundation.Validation;
-using WoW.Two.Sdk.Beta.Be.Mediator;
-using WoW.Two.Sdk.Beta.Be.Mediator.Validation;
-using WoW.Two.Sdk.Beta.Be.Data.Migrations.Bespoke;
-using WoW.Two.Sdk.Beta.Be.Files.Module;
-using WoW.Two.Sdk.Beta.Be.Storage.Core;
-using WoW.Two.Sdk.Beta.Be.Storage.FileSystem;
-using WoW.Two.Sdk.Beta.Be.Web.Json;
+using WoD.Sdk.Beta.Be.Foundation.Validation;
+using WoD.Sdk.Beta.Be.Mediator;
+using WoD.Sdk.Beta.Be.Mediator.Validation;
+using WoD.Sdk.Beta.Be.Data.Migrations.Bespoke;
+using WoD.Sdk.Beta.Be.Files.Module;
+using WoD.Sdk.Beta.Be.Storage.Core;
+using WoD.Sdk.Beta.Be.Storage.FileSystem;
+using WoD.Sdk.Beta.Be.Web.Json;
 
 namespace Files.Api.Configurations;
 

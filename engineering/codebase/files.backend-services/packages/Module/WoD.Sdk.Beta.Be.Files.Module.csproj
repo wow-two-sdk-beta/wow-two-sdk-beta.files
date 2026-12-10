@@ -11,12 +11,12 @@
 
   <ItemGroup>
     <FrameworkReference Include="Microsoft.AspNetCore.App" />
-    <PackageReference Include="WoW2.Sdk.Beta.Be" />
+    <PackageReference Include="WoD.Sdk.Beta.Be" />
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\Abstractions\WoW.Two.Sdk.Beta.Be.Files.Abstractions.csproj" />
-    <ProjectReference Include="..\Formats\WoW.Two.Sdk.Beta.Be.Files.Formats.csproj" />
+    <ProjectReference Include="..\Abstractions\WoD.Sdk.Beta.Be.Files.Abstractions.csproj" />
+    <ProjectReference Include="..\Formats\WoD.Sdk.Beta.Be.Files.Formats.csproj" />
   </ItemGroup>
 
   <!-- SQL migrations ship embedded (logical name "Migrations/Postgres/NNN-name/Apply.sql"); FilesMigrations reads one
@@ -34,7 +34,7 @@
     <InternalsVisibleTo Include="Files.Tests.Conformance" />
     <InternalsVisibleTo Include="Files.Api" />
     <InternalsVisibleTo Include="Files.Infrastructure" />
-    <InternalsVisibleTo Include="WoW.Two.Sdk.Beta.Be.Files.Server" />
+    <InternalsVisibleTo Include="WoD.Sdk.Beta.Be.Files.Server" />
   </ItemGroup>
 
 </Project>

@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Files.Module.Imports;
+namespace WoD.Sdk.Beta.Be.Files.Module.Imports;
 
 /// <summary>Represents an import and the progress of each source.</summary>
 /// <param name="Id">The import's id.</param>

@@ -1,13 +1,13 @@
-# wow-two-sdk-beta.files — Capability spec
+# wod-sdk-beta.files — Capability spec
 
 *Last updated: 2026-11-08*
 
 > One way to store, transform, compress, protect, share and serve files, shipped in the three capability forms
-> (`wow-two-ws/conventions/development/capability-forms.md`). Products stop writing their own `MediaStore`.
+> (`wod-ws/conventions/development/capability-forms.md`). Products stop writing their own `MediaStore`.
 >
 > **Status:** the developer chose to build it on 2026-10-21; first consumer Ocharo. Its own domain repo since
-> 2026-10-26, moved here from the hub (`wow-two-ws/ideas/file-storage-service-spec.md`). Open: platform decisions
-> (`wow-two-ws/docs/platform-decisions.md`) D6, D8. State and decisions: [context.md](context.md). Analysis and its
+> 2026-10-26, moved here from the hub (`wod-ws/ideas/file-storage-service-spec.md`). Open: platform decisions
+> (`wod-ws/docs/platform-decisions.md`) D6, D8. State and decisions: [context.md](context.md). Analysis and its
 > decision queue: [files analysis](../engineering/research/files-analysis-2026-10/files-analysis-2026-10.md).
 
 ## Problem
@@ -18,7 +18,7 @@
 - the same `MediaStore` (content-hash paths, WebP previews) is copied into Catalogue, Brand and Blog; limits differ
   per copy (15, 20, 30 MB) and Desk repeats Catalogue's limits.
 - nothing has file metadata, quotas, scanning, signed downloads or a CDN; Desk serves every file through the API.
-- across WoW2 only ListingShelf (local `photos/`) and TranscriptForge (2 GB uploads) store files; no product uses the
+- across WoD only ListingShelf (local `photos/`) and TranscriptForge (2 GB uploads) store files; no product uses the
   SDK `Storage/` module yet.
 
 ---
@@ -27,12 +27,12 @@
 
 | Form | Ships | Named consumer | State |
 |---|---|---|---|
-| 1 · library | `WoW2.Sdk.Beta.Be.Files.Module` over core `Storage/` byte adapters, plus `@wow-two-beta/fe-files` | a product with files in its own bucket | planned |
+| 1 · library | `WoD.Sdk.Beta.Be.Files.Module` over core `Storage/` byte adapters, plus `@wod-beta/fe-files` | a product with files in its own bucket | planned |
 | 2 · self-hosted service | `…Files.Client` + the `files` image, `Single` tenancy | Ocharo's own instance, after its first tenant move | planned |
-| 3 · provided service | `…Files.Client` against the shared files host, `Shared` tenancy | WoW2 apps (Harvest, Events), Ocharo | planned |
+| 3 · provided service | `…Files.Client` against the shared files host, `Shared` tenancy | WoD apps (Harvest, Events), Ocharo | planned |
 
 - decided 2026-10-26: its own domain repo, separate from the be sdk, per domain structure
-  (`wow-two-ws/conventions/development/repo/structure/domain-structure.md`); new libraries leave the sdk one domain at
+  (`wod-ws/conventions/development/repo/structure/domain-structure.md`); new libraries leave the sdk one domain at
   a time, bigger ones first.
 - confirmed 2026-10-26: one files domain — storage, server, formats, compression, images, documents, video, icons —
   in one repo of granular packages ([T6](../engineering/research/files-analysis-2026-10/t6-library-shape.md)); the
@@ -42,7 +42,7 @@
 - every form authorizes through one principal from Identity: a service's call needs its scope, a person's call its
   scope and a `files:` permission, checked against the organization and visibility of each file
   ([T8](../engineering/research/files-analysis-2026-10/t8-identity-contracts.md) § Policy shape).
-- the 2024 repo `wow-two-platform/wow-two-platform.storage.file` held an empty solution on `main` and a content-type
+- the 2024 repo `wod-platform/wod-platform.storage.file` held an empty solution on `main` and a content-type
   registry draft on `dev`; its useful parts live on in Formats
   ([legacy notes](../engineering/research/legacy-storage-file.md)).
 
@@ -50,7 +50,7 @@
 
 Decided 2026-10-25: one instance per owner, shared by that owner's services.
 
-- WoW2's own instance belongs to the WoW2 apps: Harvest's captures and the Events catalogs' media live there.
+- WoD's own instance belongs to the WoD apps: Harvest's captures and the Events catalogs' media live there.
 - Ocharo's media — products, brand, uploads, its files about events — starts as a tenant on the shared files host
   (2026-10-26) and moves to Ocharo's own instance later.
 - a self-hosted Harvest and Events ship with a Files instance in the same bundle, split the same way.
@@ -66,7 +66,7 @@ once, on a cheaper or storage-fit server.
 - it carries file migrations: from legacy stores, and between instances as a product grows or shrinks.
 - one image with three roles (`api`, `worker`, `delivery`), one process in P1; the shared host runs it in `Shared`
   tenancy mode, an owner's instance in `Single` mode with one tenant row.
-- WoW2's own instance is the first shared host; Ocharo starts on it too.
+- WoD's own instance is the first shared host; Ocharo starts on it too.
 - a tenant moves between instances by a signed export bundle plus a byte copy or a bucket re-point; public URLs sit
   on the tenant's own hostname, so a move is a DNS change.
 - its server and byte store fold into D6.
@@ -97,7 +97,7 @@ once, on a cheaper or storage-fit server.
 - fe SDK: `filePicker`, `fileUploadPicker`, `imageCropEditor`, `imageEditor`, `imagePreview`, an upload queue with
   multipart POST; `forms/fileUpload` is empty.
 - Ocharo's proposal (`ocharo-platform/engineering/research/desk/2026-10-09-media-storage-strategy.md`): one private
-  media capability, metadata in PostgreSQL, bytes through the WoW2 blob abstraction, API-proxied uploads first,
+  media capability, metadata in PostgreSQL, bytes through the WoD blob abstraction, API-proxied uploads first,
   short-lived signed URLs. This spec adopts it.
 
 ---
@@ -204,11 +204,11 @@ Decided 2026-10-26 (D7): files go out publicly, through share links behind gates
 The whole vector sits in the backlog; versions pull the slice products need now and grow the rest in parallel after
 the first release (decided 2026-10-26). Each version is one folder in
 [version-track/](../engineering/planning/version-track/); the cross-capability order stays in
-`wow-two-ws/docs/platform-apps.md`.
+`wod-ws/docs/platform-apps.md`.
 
 1. the library: contract, formats, the files module with metadata, signed URLs and policy; the fe upload kit and icons.
 2. the service: host, API, console, Dockerfile, `deploy.yml`, conformance suite.
-3. the shared files host: deploy; WoW2 apps and Ocharo join as tenants.
+3. the shared files host: deploy; WoD apps and Ocharo join as tenants.
 4. Ocharo: migrate through Wheelhouse — Catalogue and Brand first (smallest), Blog and Marketing, Desk last (largest).
 5. P2 across the vector; Ocharo's own instance by a tenant move.
 

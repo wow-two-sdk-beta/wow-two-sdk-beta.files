@@ -11,14 +11,14 @@
     <PackageReference Include="xunit.runner.visualstudio" PrivateAssets="all" />
     <PackageReference Include="AwesomeAssertions" />
     <PackageReference Include="Microsoft.Extensions.TimeProvider.Testing" />
-    <PackageReference Include="WoW2.Sdk.Beta.Be.Identity.Testing" />
+    <PackageReference Include="WoD.Sdk.Beta.Be.Identity.Testing" />
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\packages\Formats\WoW.Two.Sdk.Beta.Be.Files.Formats.csproj" />
-    <ProjectReference Include="..\..\packages\Module\WoW.Two.Sdk.Beta.Be.Files.Module.csproj" />
-    <ProjectReference Include="..\..\packages\Client\WoW.Two.Sdk.Beta.Be.Files.Client.csproj" />
-    <ProjectReference Include="..\..\packages\Server\WoW.Two.Sdk.Beta.Be.Files.Server.csproj" />
+    <ProjectReference Include="..\..\packages\Formats\WoD.Sdk.Beta.Be.Files.Formats.csproj" />
+    <ProjectReference Include="..\..\packages\Module\WoD.Sdk.Beta.Be.Files.Module.csproj" />
+    <ProjectReference Include="..\..\packages\Client\WoD.Sdk.Beta.Be.Files.Client.csproj" />
+    <ProjectReference Include="..\..\packages\Server\WoD.Sdk.Beta.Be.Files.Server.csproj" />
     <ProjectReference Include="..\..\service\Files.Api\Files.Api.csproj" />
   </ItemGroup>
 

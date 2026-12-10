@@ -1,7 +1,7 @@
-using WoW.Two.Sdk.Beta.Be.Files.Module.Imports.Commands;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Imports.Queries;
-using WoW.Two.Sdk.Beta.Be.Mediator;
-using WoW.Two.Sdk.Beta.Be.Mediator.Result;
+using WoD.Sdk.Beta.Be.Files.Module.Imports.Commands;
+using WoD.Sdk.Beta.Be.Files.Module.Imports.Queries;
+using WoD.Sdk.Beta.Be.Mediator;
+using WoD.Sdk.Beta.Be.Mediator.Result;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.WebUtilities;
@@ -9,11 +9,11 @@ using Microsoft.Net.Http.Headers;
 using Files.Api.Auth;
 using Files.Api.Files.Filters;
 using Files.Api.Imports.Models;
-using WoW.Two.Sdk.Beta.Be.Files;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Imports;
-using WoW.Two.Sdk.Beta.Be.Foundation.Errors;
-using WoW.Two.Sdk.Beta.Be.Web.Contracts;
-using WoW.Two.Sdk.Beta.Be.Web.ExceptionHandling.Extensions;
+using WoD.Sdk.Beta.Be.Files;
+using WoD.Sdk.Beta.Be.Files.Module.Imports;
+using WoD.Sdk.Beta.Be.Foundation.Errors;
+using WoD.Sdk.Beta.Be.Web.Contracts;
+using WoD.Sdk.Beta.Be.Web.ExceptionHandling.Extensions;
 
 namespace Files.Api.Imports.Controllers;
 

@@ -1,6 +1,6 @@
-using WoW.Two.Sdk.Beta.Be.Data.Migrations.Bespoke;
+using WoD.Sdk.Beta.Be.Data.Migrations.Bespoke;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Module;
+namespace WoD.Sdk.Beta.Be.Files.Module;
 
 /// <summary>Names the module's SQL migrations: the be sdk migration set <see cref="SetName"/>, embedded once per engine as
 /// <c>Migrations/{Postgres,Sqlite}/NNN-name/{Apply,Rollback}.sql</c>.</summary>

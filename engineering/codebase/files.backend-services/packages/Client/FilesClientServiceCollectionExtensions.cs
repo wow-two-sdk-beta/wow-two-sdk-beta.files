@@ -1,16 +1,16 @@
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Options;
-using WoW.Two.Sdk.Beta.Be.Files.Audit;
-using WoW.Two.Sdk.Beta.Be.Files.Client.Files;
-using WoW.Two.Sdk.Beta.Be.Files.Client.Transport;
-using WoW.Two.Sdk.Beta.Be.Files.References;
-using WoW.Two.Sdk.Beta.Be.Files.Store;
-using WoW.Two.Sdk.Beta.Be.Files.Uploads;
-using WoW.Two.Sdk.Beta.Be.Files.Urls;
-using WoW.Two.Sdk.Beta.Be.Http.Auth.OAuth2ClientCredentials;
-using WoW.Two.Sdk.Beta.Be.Http.Auth.OAuth2TokenExchange;
+using WoD.Sdk.Beta.Be.Files.Audit;
+using WoD.Sdk.Beta.Be.Files.Client.Files;
+using WoD.Sdk.Beta.Be.Files.Client.Transport;
+using WoD.Sdk.Beta.Be.Files.References;
+using WoD.Sdk.Beta.Be.Files.Store;
+using WoD.Sdk.Beta.Be.Files.Uploads;
+using WoD.Sdk.Beta.Be.Files.Urls;
+using WoD.Sdk.Beta.Be.Http.Auth.OAuth2ClientCredentials;
+using WoD.Sdk.Beta.Be.Http.Auth.OAuth2TokenExchange;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Client;
+namespace WoD.Sdk.Beta.Be.Files.Client;
 
 /// <summary>Registers the Files HTTP client (Forms 2 and 3).</summary>
 public static class FilesClientServiceCollectionExtensions

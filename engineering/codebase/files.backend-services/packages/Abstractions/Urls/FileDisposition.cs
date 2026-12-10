@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Files.Urls;
+namespace WoD.Sdk.Beta.Be.Files.Urls;
 
 /// <summary>Decides whether a browser shows a served file or saves it.</summary>
 public enum FileDisposition

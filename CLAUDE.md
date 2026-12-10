@@ -1,4 +1,4 @@
-# wow-two-sdk-beta.files
+# wod-sdk-beta.files
 
 Files for every product — store, upload, transform, compress, share and serve them — as a .NET package family, an npm package and a service image, under one contract.
 
@@ -14,7 +14,7 @@ Files for every product — store, upload, transform, compress, share and serve 
 product/                 ← the capability (no code): product · context · features · flows · brand
 engineering/             ← the HOW
 ├── architecture/        ← architecture · contract · package-registry · decisions/ · flows/
-├── development/         ← this repo's dev guidelines (defer to wow-two-ws/conventions/)
+├── development/         ← this repo's dev guidelines (defer to wod-ws/conventions/)
 ├── planning/            ← backlog.md + version-track/v{X.Y}/ (newest = active; drives the image version only)
 ├── deployment/          ← deploy.yml · Dockerfile · docker-compose.yml · deployment.md
 ├── research/ · scripts/ ← analyses · release helpers publish-packages.yml calls
@@ -25,7 +25,7 @@ engineering/             ← the HOW
 
 ## Rules
 
-- Shape: wow-two-ws/conventions/development/repo/structure/domain-structure.md; repo-specific deltas only in `engineering/development/`.
+- Shape: wod-ws/conventions/development/repo/structure/domain-structure.md; repo-specific deltas only in `engineering/development/`.
 - The contract lives in `packages/Abstractions`; Module (Form 1) and Client (Forms 2/3) implement it, and
   `Files.Tests.Conformance` runs the one suite (in `packages/Testing`) against both.
 - Core keeps the `Storage/` byte adapters; every Files byte goes through core `IBlobRepository`.
@@ -38,7 +38,7 @@ engineering/             ← the HOW
   only hosting, the HTTP mirror of the contract and the hosted pages.
 - Package versions come from tags (`be-v*` NuGet, `fe-v*` npm) in `publish-packages.yml`; never commit a version,
   never create a GitHub Release for a package tag. The image version comes from the version track (`v*`).
-- Core is pinned (`BackendSdkVersion`, the exact `@wow-two-beta/fe`); a needed core change goes to core first, then the
+- Core is pinned (`BackendSdkVersion`, the exact `@wod-beta/fe`); a needed core change goes to core first, then the
   pin moves here. `core-latest.yml` tests the newest core nightly; a red run is a fix here, not a gate.
 - Schema changes are `packages/Module/Migrations/{Postgres,Sqlite}/NNN-name/{Apply,Rollback}.sql` pairs, one per dialect
   with the same ordinal and name; never edit an applied one. The service runs on PostgreSQL; SQLite is the tests' speed lane.

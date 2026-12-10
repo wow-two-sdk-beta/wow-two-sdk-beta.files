@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Files.Store;
+namespace WoD.Sdk.Beta.Be.Files.Store;
 
 /// <summary>Filters and pages a file list; every filter is optional.</summary>
 public sealed record FileQuery

@@ -1,4 +1,4 @@
-# WoW2.Sdk.Beta.Be.Files.Testing
+# WoD.Sdk.Beta.Be.Files.Testing
 
 The Files test kit:
 
@@ -10,5 +10,5 @@ The Files test kit:
   height)`, a real image for variant tests.
 
 ```bash
-dotnet add package WoW2.Sdk.Beta.Be.Files.Testing --prerelease
+dotnet add package WoD.Sdk.Beta.Be.Files.Testing --prerelease
 ```

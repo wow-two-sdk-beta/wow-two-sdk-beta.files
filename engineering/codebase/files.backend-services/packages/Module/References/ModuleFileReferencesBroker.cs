@@ -1,14 +1,14 @@
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Options;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Blobs;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Callers;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Persistence;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Store;
-using WoW.Two.Sdk.Beta.Be.Files.References;
-using WoW.Two.Sdk.Beta.Be.Files.Store;
-using WoW.Two.Sdk.Beta.Be.Foundation.Results;
+using WoD.Sdk.Beta.Be.Files.Module.Blobs;
+using WoD.Sdk.Beta.Be.Files.Module.Callers;
+using WoD.Sdk.Beta.Be.Files.Module.Persistence;
+using WoD.Sdk.Beta.Be.Files.Module.Store;
+using WoD.Sdk.Beta.Be.Files.References;
+using WoD.Sdk.Beta.Be.Files.Store;
+using WoD.Sdk.Beta.Be.Foundation.Results;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Module.References;
+namespace WoD.Sdk.Beta.Be.Files.Module.References;
 
 /// <summary>Integrates the in-process references: which of the caller's tenant's records use a file. Attaching keeps
 /// the file alive; the last detach starts its orphan retention when the app has one.</summary>

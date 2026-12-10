@@ -1,9 +1,9 @@
-using WoW.Two.Sdk.Beta.Be.Files.Module.Delivery.Models;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Delivery.Queries;
-using WoW.Two.Sdk.Beta.Be.Mediator.Cqrs;
-using WoW.Two.Sdk.Beta.Be.Mediator.Result;
+using WoD.Sdk.Beta.Be.Files.Module.Delivery.Models;
+using WoD.Sdk.Beta.Be.Files.Module.Delivery.Queries;
+using WoD.Sdk.Beta.Be.Mediator.Cqrs;
+using WoD.Sdk.Beta.Be.Mediator.Result;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Module.Delivery.QueryHandlers;
+namespace WoD.Sdk.Beta.Be.Files.Module.Delivery.QueryHandlers;
 
 internal sealed class ReadPublicFileDeliveryQueryHandler(IFilesDeliveryService delivery, FileDeliveryReader reader)
     : IQueryHandler<ReadPublicFileDeliveryQuery, AppResult<FileDeliveryRead>>

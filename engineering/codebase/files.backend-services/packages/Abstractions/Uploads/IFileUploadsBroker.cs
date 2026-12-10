@@ -1,7 +1,7 @@
-using WoW.Two.Sdk.Beta.Be.Files.Store;
-using WoW.Two.Sdk.Beta.Be.Foundation.Results;
+using WoD.Sdk.Beta.Be.Files.Store;
+using WoD.Sdk.Beta.Be.Foundation.Results;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Uploads;
+namespace WoD.Sdk.Beta.Be.Files.Uploads;
 
 /// <summary>Integrates Files uploads — bytes in, checked against the app policy — in process or over the service.</summary>
 public interface IFileUploadsBroker

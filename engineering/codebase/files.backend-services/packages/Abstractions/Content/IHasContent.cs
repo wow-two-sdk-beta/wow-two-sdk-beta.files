@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Files.Content;
+namespace WoD.Sdk.Beta.Be.Files.Content;
 
 /// <summary>Defines access to a file's content.</summary>
 /// <typeparam name="TContent">The representation of the file's content.</typeparam>

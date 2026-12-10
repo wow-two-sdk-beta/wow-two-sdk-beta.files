@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Files.Module.Sweeps;
+namespace WoD.Sdk.Beta.Be.Files.Module.Sweeps;
 
 /// <summary>Represents what one sweep purged.</summary>
 /// <param name="Files">The file rows purged: deleted past retention, or expired.</param>

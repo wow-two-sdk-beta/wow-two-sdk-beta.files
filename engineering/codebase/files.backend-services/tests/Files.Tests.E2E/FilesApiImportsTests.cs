@@ -3,7 +3,7 @@ using System.Net.Http.Headers;
 using System.Net.Http.Json;
 using System.Text.Json;
 using AwesomeAssertions;
-using WoW.Two.Sdk.Beta.Be.Files.Testing.Files;
+using WoD.Sdk.Beta.Be.Files.Testing.Files;
 using static Files.Tests.E2E.FilesApiRequests;
 
 namespace Files.Tests.E2E;

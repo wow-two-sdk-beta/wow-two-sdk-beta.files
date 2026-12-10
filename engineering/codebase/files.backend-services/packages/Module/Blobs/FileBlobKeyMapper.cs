@@ -1,6 +1,6 @@
 using System.Text.RegularExpressions;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Module.Blobs;
+namespace WoD.Sdk.Beta.Be.Files.Module.Blobs;
 
 /// <summary>Maps a tenant and a SHA-256 to the blob store key of their bytes: <c>{tenant}/{sha256[..2]}/{sha256}</c>.</summary>
 internal static partial class FileBlobKeyMapper

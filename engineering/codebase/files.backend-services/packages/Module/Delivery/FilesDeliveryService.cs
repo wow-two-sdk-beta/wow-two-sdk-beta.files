@@ -1,17 +1,17 @@
 using System.Globalization;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Options;
-using WoW.Two.Sdk.Beta.Be.Files.Formats.Types;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Audit;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Blobs;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Persistence;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Store;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Urls;
-using WoW.Two.Sdk.Beta.Be.Files.Store;
-using WoW.Two.Sdk.Beta.Be.Files.Urls;
-using WoW.Two.Sdk.Beta.Be.Foundation.Results;
+using WoD.Sdk.Beta.Be.Files.Formats.Types;
+using WoD.Sdk.Beta.Be.Files.Module.Audit;
+using WoD.Sdk.Beta.Be.Files.Module.Blobs;
+using WoD.Sdk.Beta.Be.Files.Module.Persistence;
+using WoD.Sdk.Beta.Be.Files.Module.Store;
+using WoD.Sdk.Beta.Be.Files.Module.Urls;
+using WoD.Sdk.Beta.Be.Files.Store;
+using WoD.Sdk.Beta.Be.Files.Urls;
+using WoD.Sdk.Beta.Be.Foundation.Results;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Module.Delivery;
+namespace WoD.Sdk.Beta.Be.Files.Module.Delivery;
 
 /// <summary>Finds and opens what the content host serves, checking a signed URL with the issuer that signed it. A
 /// variant is served while its source file is: live, not deleted, ready, and public for a public URL.</summary>

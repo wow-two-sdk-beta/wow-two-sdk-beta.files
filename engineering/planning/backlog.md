@@ -1,9 +1,9 @@
-# wow-two-sdk-beta.files — Backlog
+# wod-sdk-beta.files — Backlog
 
 *Last updated: 2026-12-07*
 
 Every unbuilt item, grouped; top of each group = next. Shipped work lives in [`version-track/`](version-track/).
-Shape: wow-two-ws/conventions/planning/version-track/version-track.md
+Shape: wod-ws/conventions/planning/version-track/version-track.md
 
 - Source: the feature vector [T2](../research/files-analysis-2026-10/t2-feature-vector.md). `P1` · `P2` · `P3` in
   Notes is the spec's tier (the Ocharo slice · the rest of the vector · a named consumer first), not a version.

@@ -1,9 +1,9 @@
 using Files.Application.Files.Queries;
 using Files.Infrastructure.Access.Extensions;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Callers;
-using WoW.Two.Sdk.Beta.Be.Files.Store;
-using WoW.Two.Sdk.Beta.Be.Mediator.Cqrs;
-using WoW.Two.Sdk.Beta.Be.Mediator.Result;
+using WoD.Sdk.Beta.Be.Files.Module.Callers;
+using WoD.Sdk.Beta.Be.Files.Store;
+using WoD.Sdk.Beta.Be.Mediator.Cqrs;
+using WoD.Sdk.Beta.Be.Mediator.Result;
 
 namespace Files.Infrastructure.Files.QueryHandlers;
 

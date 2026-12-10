@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Files.Module.Imports;
+namespace WoD.Sdk.Beta.Be.Files.Module.Imports;
 
 /// <summary>Represents one import: a product's legacy files moving into a tenant.</summary>
 internal sealed class FileImportEntity

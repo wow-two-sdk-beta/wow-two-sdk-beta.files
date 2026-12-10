@@ -1,6 +1,6 @@
 using Microsoft.AspNetCore.Http;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Server.Delivery;
+namespace WoD.Sdk.Beta.Be.Files.Server.Delivery;
 
 /// <summary>Holds the headers every content-host response carries, so user content never runs as active content on
 /// the host and other origins may still embed it.</summary>

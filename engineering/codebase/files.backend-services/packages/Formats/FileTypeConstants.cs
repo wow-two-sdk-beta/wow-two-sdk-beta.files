@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Files.Formats;
+namespace WoD.Sdk.Beta.Be.Files.Formats;
 
 /// <summary>Holds the limits the file-type checks work within.</summary>
 public static class FileTypeConstants

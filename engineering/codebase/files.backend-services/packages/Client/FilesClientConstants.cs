@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Files.Client;
+namespace WoD.Sdk.Beta.Be.Files.Client;
 
 /// <summary>Holds the names the Files HTTP client registers under.</summary>
 public static class FilesClientConstants

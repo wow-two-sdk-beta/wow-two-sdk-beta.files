@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Files.Store;
+namespace WoD.Sdk.Beta.Be.Files.Store;
 
 /// <summary>Maps shared image sizes to their target widths in pixels.</summary>
 public static class ImageVariantPresets

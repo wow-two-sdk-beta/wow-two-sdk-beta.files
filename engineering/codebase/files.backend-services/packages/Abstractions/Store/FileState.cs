@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Files.Store;
+namespace WoD.Sdk.Beta.Be.Files.Store;
 
 /// <summary>Tracks a file from upload to use: <c>Uploading</c> → <c>Pending</c> → <c>Ready</c>, or a terminal refusal.</summary>
 public enum FileState

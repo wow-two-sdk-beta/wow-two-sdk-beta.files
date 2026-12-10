@@ -5,16 +5,16 @@
     the hosted pages. It takes the domain's own packages by ProjectReference, never by a published version.
   -->
   <ItemGroup>
-    <PackageReference Include="WoW2.Sdk.Beta.Be" />
-    <PackageReference Include="WoW2.Sdk.Beta.Be.Identity.Auth" />
+    <PackageReference Include="WoD.Sdk.Beta.Be" />
+    <PackageReference Include="WoD.Sdk.Beta.Be.Identity.Auth" />
     <PackageReference Include="Npgsql" />
   </ItemGroup>
 
   <ItemGroup>
     <ProjectReference Include="../Files.Infrastructure/Files.Infrastructure.csproj" />
     <ProjectReference Include="../Files.Application/Files.Application.csproj" />
-    <ProjectReference Include="..\..\packages\Module\WoW.Two.Sdk.Beta.Be.Files.Module.csproj" />
-    <ProjectReference Include="..\..\packages\Server\WoW.Two.Sdk.Beta.Be.Files.Server.csproj" />
+    <ProjectReference Include="..\..\packages\Module\WoD.Sdk.Beta.Be.Files.Module.csproj" />
+    <ProjectReference Include="..\..\packages\Server\WoD.Sdk.Beta.Be.Files.Server.csproj" />
   </ItemGroup>
 
   <PropertyGroup>

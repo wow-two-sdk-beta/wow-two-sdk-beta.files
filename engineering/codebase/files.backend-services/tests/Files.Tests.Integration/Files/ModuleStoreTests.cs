@@ -1,7 +1,7 @@
 using AwesomeAssertions;
 using Files.Tests.Lanes;
-using WoW.Two.Sdk.Beta.Be.Files.Store;
-using WoW.Two.Sdk.Beta.Be.Foundation.Errors;
+using WoD.Sdk.Beta.Be.Files.Store;
+using WoD.Sdk.Beta.Be.Foundation.Errors;
 using static Files.Tests.Integration.Files.ModuleHarness;
 
 namespace Files.Tests.Integration.Files;

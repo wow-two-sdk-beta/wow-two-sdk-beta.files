@@ -1,13 +1,13 @@
-# wow-two-sdk-beta.files — Frontend Development Guidelines
+# wod-sdk-beta.files — Frontend Development Guidelines
 
-Defer to `wow-two-ws/conventions/development/frontend/`.
+Defer to `wod-ws/conventions/development/frontend/`.
 
 ## Workspace
 
 - Frontend root: `engineering/codebase/files.frontend-services/`; Node `24.11.0` from `.nvmrc`, `pnpm@10.33.2`.
-- `packages/fe-files` is `@wow-two-beta/fe-files`, published to npm: `./contracts` (the TypeScript mirror of the be
+- `packages/fe-files` is `@wod-beta/fe-files`, published to npm: `./contracts` (the TypeScript mirror of the be
   contract) and `./icons` (`FileIcon`, `fileTypeOf`, the type table generated from the be registry). It peers
-  `@wow-two-beta/fe` at `>=0.0.n <0.1.0`, `n` the pinned version; `check:package` enforces it.
+  `@wod-beta/fe` at `>=0.0.n <0.1.0`, `n` the pinned version; `check:package` enforces it.
 - `apps/web` is `@files/web`, private: the console (`/`) and the icon page (`/icons`); share and request pages join it. It takes `fe-files` by
   `workspace:*`, through its `exports` only — the way a product would; the package never imports `apps/`.
 - App source uses `bootstrap`, `presentation`, `application`, `domain`, and `integration` layers.

@@ -1,4 +1,4 @@
-# WoW2.Sdk.Beta.Be.Files.Module
+# WoD.Sdk.Beta.Be.Files.Module
 
 Form 1 of the Files capability: uploads and the file store in the consumer's process, over the consumer's database
 and blob store. The store is PostgreSQL (`Provider`, default `Postgres`; `Sqlite` for tests). The schema ships embedded
@@ -20,7 +20,7 @@ connection string, and the be sdk boot or deploy helpers apply it with the consu
   app and actor; replace the service to resolve callers another way
 
 ```bash
-dotnet add package WoW2.Sdk.Beta.Be.Files.Module --prerelease
+dotnet add package WoD.Sdk.Beta.Be.Files.Module --prerelease
 ```
 
 ```csharp

@@ -1,4 +1,4 @@
-using WoW.Two.Sdk.Beta.Be.Identity.CurrentPrincipal;
+using WoD.Sdk.Beta.Be.Identity.CurrentPrincipal;
 
 namespace Files.Application.Access.Models;
 

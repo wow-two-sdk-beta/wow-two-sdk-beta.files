@@ -1,6 +1,6 @@
-using WoW.Two.Sdk.Beta.Be.Foundation.Errors;
+using WoD.Sdk.Beta.Be.Foundation.Errors;
 
-namespace WoW.Two.Sdk.Beta.Be.Files;
+namespace WoD.Sdk.Beta.Be.Files;
 
 /// <summary>Holds the error catalogue of the Files contract.</summary>
 public static class FilesErrors

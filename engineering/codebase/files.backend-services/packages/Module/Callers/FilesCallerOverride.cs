@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Files.Module.Callers;
+namespace WoD.Sdk.Beta.Be.Files.Module.Callers;
 
 /// <summary>Holds a caller that wins over the request's principal for the rest of a scope's call, such as an import
 /// pushing into its own tenant as <c>import:{id}</c>; <see cref="PrincipalFilesCallerService"/> reads it first.</summary>

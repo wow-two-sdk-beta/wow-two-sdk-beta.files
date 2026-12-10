@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Files.Store;
+namespace WoD.Sdk.Beta.Be.Files.Store;
 
 /// <summary>Changes a file's metadata; a null member leaves its field as it is.</summary>
 public sealed record FilePatch

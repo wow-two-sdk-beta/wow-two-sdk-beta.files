@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Files.Client;
+namespace WoD.Sdk.Beta.Be.Files.Client;
 
 /// <summary>Sets whom a Files call acts as, for work a person started that later runs as the service.</summary>
 /// <remarks>With Identity set, a call acts for the person when one is on it and as the service otherwise; work accepted

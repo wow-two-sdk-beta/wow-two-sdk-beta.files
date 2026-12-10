@@ -1,6 +1,6 @@
-using WoW.Two.Sdk.Beta.Be.Http.Auth.OAuth2;
+using WoD.Sdk.Beta.Be.Http.Auth.OAuth2;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Client;
+namespace WoD.Sdk.Beta.Be.Files.Client;
 
 /// <summary>Holds the Identity client the Files client gets its tokens from, with the be sdk's own OAuth2 settings: the
 /// token endpoint, the client id, <see cref="OAuth2TokenClientOptions.ClientSecret"/> or

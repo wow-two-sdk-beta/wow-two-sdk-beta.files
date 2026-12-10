@@ -1,8 +1,8 @@
 using System.Security.Cryptography;
-using WoW.Two.Sdk.Beta.Be.Files.Formats;
-using WoW.Two.Sdk.Beta.Be.Foundation.Results;
+using WoD.Sdk.Beta.Be.Files.Formats;
+using WoD.Sdk.Beta.Be.Foundation.Results;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Module.Uploads;
+namespace WoD.Sdk.Beta.Be.Files.Module.Uploads;
 
 /// <summary>Holds an upload's bytes in a temporary file while they are checked: their SHA-256, size and leading
 /// bytes are known before anything is stored. Disposing deletes the file.</summary>

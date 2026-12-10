@@ -1,4 +1,4 @@
-# wow-two-sdk-beta.files
+# wod-sdk-beta.files
 
 Files for every product — store, upload, transform, compress, share and serve them — as a .NET package family, an npm package and a service image, under one contract.
 
@@ -8,14 +8,14 @@ Files for every product — store, upload, transform, compress, share and serve 
 
 | Artifact | Registry | Line · tag | Install |
 |---|---|---|---|
-| `WoW2.Sdk.Beta.Be.Files.Abstractions` — the contract | nuget.org | `10.y.z-beta` · `be-v*` | `dotnet add package WoW2.Sdk.Beta.Be.Files.Abstractions --prerelease` |
-| `WoW2.Sdk.Beta.Be.Files.Formats` — file-type registry, sniffing, safe names | nuget.org | `10.y.z-beta` · `be-v*` | `dotnet add package WoW2.Sdk.Beta.Be.Files.Formats --prerelease` |
-| `WoW2.Sdk.Beta.Be.Files.Module` — Form 1, in process | nuget.org | `10.y.z-beta` · `be-v*` | `dotnet add package WoW2.Sdk.Beta.Be.Files.Module --prerelease` |
-| `WoW2.Sdk.Beta.Be.Files.Client` — Forms 2 and 3, over HTTP | nuget.org | `10.y.z-beta` · `be-v*` | `dotnet add package WoW2.Sdk.Beta.Be.Files.Client --prerelease` |
-| `WoW2.Sdk.Beta.Be.Files.Server` — delivery and share routes, tenancy | nuget.org | `10.y.z-beta` · `be-v*` | `dotnet add package WoW2.Sdk.Beta.Be.Files.Server --prerelease` |
-| `WoW2.Sdk.Beta.Be.Files.Testing` — fake and conformance suite | nuget.org | `10.y.z-beta` · `be-v*` | `dotnet add package WoW2.Sdk.Beta.Be.Files.Testing --prerelease` |
-| `@wow-two-beta/fe-files` — contract mirror, upload kit, share UI, `/icons` | npm | `0.0.z` · `fe-v*` | `pnpm add @wow-two-beta/fe-files` |
-| `fss` service image — roles `api`, `worker`, `delivery`; `Single` or `Shared` tenancy | GHCR | `X.Y.Z` · `v*` | `ghcr.io/wow-two-sdk-beta/wow-two-sdk-beta.files/fss`, deployed by Wheelhouse |
+| `WoD.Sdk.Beta.Be.Files.Abstractions` — the contract | nuget.org | `10.y.z-beta` · `be-v*` | `dotnet add package WoD.Sdk.Beta.Be.Files.Abstractions --prerelease` |
+| `WoD.Sdk.Beta.Be.Files.Formats` — file-type registry, sniffing, safe names | nuget.org | `10.y.z-beta` · `be-v*` | `dotnet add package WoD.Sdk.Beta.Be.Files.Formats --prerelease` |
+| `WoD.Sdk.Beta.Be.Files.Module` — Form 1, in process | nuget.org | `10.y.z-beta` · `be-v*` | `dotnet add package WoD.Sdk.Beta.Be.Files.Module --prerelease` |
+| `WoD.Sdk.Beta.Be.Files.Client` — Forms 2 and 3, over HTTP | nuget.org | `10.y.z-beta` · `be-v*` | `dotnet add package WoD.Sdk.Beta.Be.Files.Client --prerelease` |
+| `WoD.Sdk.Beta.Be.Files.Server` — delivery and share routes, tenancy | nuget.org | `10.y.z-beta` · `be-v*` | `dotnet add package WoD.Sdk.Beta.Be.Files.Server --prerelease` |
+| `WoD.Sdk.Beta.Be.Files.Testing` — fake and conformance suite | nuget.org | `10.y.z-beta` · `be-v*` | `dotnet add package WoD.Sdk.Beta.Be.Files.Testing --prerelease` |
+| `@wod-beta/fe-files` — contract mirror, upload kit, share UI, `/icons` | npm | `0.0.z` · `fe-v*` | `pnpm add @wod-beta/fe-files` |
+| `fss` service image — roles `api`, `worker`, `delivery`; `Single` or `Shared` tenancy | GHCR | `X.Y.Z` · `v*` | `ghcr.io/wod-sdk-beta/wod-sdk-beta.files/fss`, deployed by Wheelhouse |
 
 Planned, each with its first code: `Files.Compression`, `Files.Images` and `Files.Documents` (moved from core
 `Media/`), `Files.Video`, `Files.Scanning` — `engineering/architecture/package-registry.md`.
@@ -72,4 +72,4 @@ bash engineering/scripts/test-next-version.sh
 - Contract: `engineering/architecture/contract.md` · packages: `engineering/architecture/package-registry.md`
 - Releases: `engineering/scripts/scripts.md` · deployment: `engineering/deployment/deployment.md`
 - Plan: `engineering/planning/backlog.md` · active version: newest `engineering/planning/version-track/v{X.Y}/`
-- Conventions: `wow-two-ws/conventions/development/repo/structure/domain-structure.md`
+- Conventions: `wod-ws/conventions/development/repo/structure/domain-structure.md`

@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Files.Client.Transport;
+namespace WoD.Sdk.Beta.Be.Files.Client.Transport;
 
 /// <summary>Ends a token client's pipeline in the Files client's own, so the handlers and the primary handler set on
 /// <see cref="FilesClientServiceCollectionExtensions.AddFilesClient"/>'s builder serve token calls too.</summary>

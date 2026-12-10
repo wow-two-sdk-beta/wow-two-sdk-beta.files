@@ -1,9 +1,9 @@
-using WoW.Two.Sdk.Beta.Be.Files.Client.Transport;
-using WoW.Two.Sdk.Beta.Be.Files.References;
-using WoW.Two.Sdk.Beta.Be.Files.Store;
-using WoW.Two.Sdk.Beta.Be.Foundation.Results;
+using WoD.Sdk.Beta.Be.Files.Client.Transport;
+using WoD.Sdk.Beta.Be.Files.References;
+using WoD.Sdk.Beta.Be.Files.Store;
+using WoD.Sdk.Beta.Be.Foundation.Results;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Client.Files;
+namespace WoD.Sdk.Beta.Be.Files.Client.Files;
 
 /// <summary>Integrates the running Files service's references.</summary>
 internal sealed class ApiFileReferencesBroker(FilesApiTransport transport) : IFileReferencesBroker

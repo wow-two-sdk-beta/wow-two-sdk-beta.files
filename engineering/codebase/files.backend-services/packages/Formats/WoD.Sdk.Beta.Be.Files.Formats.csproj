@@ -10,7 +10,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\Abstractions\WoW.Two.Sdk.Beta.Be.Files.Abstractions.csproj" />
+    <ProjectReference Include="..\Abstractions\WoD.Sdk.Beta.Be.Files.Abstractions.csproj" />
   </ItemGroup>
 
   <!-- The registry ships embedded (logical name "Registry/file-types.json"). -->

@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Files.Client;
+namespace WoD.Sdk.Beta.Be.Files.Client;
 
 /// <summary>Holds the settings of the Files HTTP client: a tenant API key or Identity tokens, at most one of them; with
 /// neither, calls go out bare for the caller's own handler.</summary>

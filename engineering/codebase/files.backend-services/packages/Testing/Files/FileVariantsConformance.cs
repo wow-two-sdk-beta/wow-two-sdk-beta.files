@@ -1,12 +1,12 @@
 using AwesomeAssertions;
-using WoW.Two.Sdk.Beta.Be.Files.Store;
-using WoW.Two.Sdk.Beta.Be.Files.Uploads;
-using WoW.Two.Sdk.Beta.Be.Files.Urls;
-using WoW.Two.Sdk.Beta.Be.Foundation.Errors;
-using WoW.Two.Sdk.Beta.Be.Foundation.Results;
+using WoD.Sdk.Beta.Be.Files.Store;
+using WoD.Sdk.Beta.Be.Files.Uploads;
+using WoD.Sdk.Beta.Be.Files.Urls;
+using WoD.Sdk.Beta.Be.Foundation.Errors;
+using WoD.Sdk.Beta.Be.Foundation.Results;
 using Xunit;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Testing.Files;
+namespace WoD.Sdk.Beta.Be.Files.Testing.Files;
 
 /// <summary>The conformance suite of image variants: what an upload under an app with variant widths gets, and which
 /// variant a URL serves.</summary>

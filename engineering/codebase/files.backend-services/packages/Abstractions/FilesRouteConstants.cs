@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Files;
+namespace WoD.Sdk.Beta.Be.Files;
 
 /// <summary>Holds the HTTP routes of the Files contract, shared by the service, the server package and the client.</summary>
 public static class FilesRouteConstants

@@ -1,10 +1,10 @@
 using System.Text.Json;
 using Microsoft.AspNetCore.WebUtilities;
-using WoW.Two.Sdk.Beta.Be.Files.Client.Transport;
-using WoW.Two.Sdk.Beta.Be.Files.References;
-using WoW.Two.Sdk.Beta.Be.Files.Store;
+using WoD.Sdk.Beta.Be.Files.Client.Transport;
+using WoD.Sdk.Beta.Be.Files.References;
+using WoD.Sdk.Beta.Be.Files.Store;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Client.Files;
+namespace WoD.Sdk.Beta.Be.Files.Client.Files;
 
 /// <summary>Maps broker calls to the service's relative routes under <see cref="FilesRouteConstants.Api"/>.</summary>
 internal static class FilesApiRouteMapper

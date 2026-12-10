@@ -1,6 +1,6 @@
-using WoW.Two.Sdk.Beta.Be.Files.Content;
+using WoD.Sdk.Beta.Be.Files.Content;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Store;
+namespace WoD.Sdk.Beta.Be.Files.Store;
 
 /// <summary>Represents an open read of a file's bytes; the caller disposes <see cref="Content"/>.</summary>
 /// <param name="Content">The bytes, positioned at the start of the requested range.</param>

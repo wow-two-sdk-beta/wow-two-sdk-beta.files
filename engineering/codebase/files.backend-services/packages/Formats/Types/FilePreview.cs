@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Files.Formats.Types;
+namespace WoD.Sdk.Beta.Be.Files.Formats.Types;
 
 /// <summary>Refers to the previewer that shows a file of a type.</summary>
 public enum FilePreview

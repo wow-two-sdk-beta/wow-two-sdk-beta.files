@@ -1,8 +1,8 @@
 using Microsoft.Extensions.Options;
-using WoW.Two.Sdk.Beta.Be.Identity.CurrentPrincipal;
-using WoW.Two.Sdk.Beta.Be.Tenancy.Core;
+using WoD.Sdk.Beta.Be.Identity.CurrentPrincipal;
+using WoD.Sdk.Beta.Be.Tenancy.Core;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Module.Callers;
+namespace WoD.Sdk.Beta.Be.Files.Module.Callers;
 
 /// <summary>Resolves the caller: an active <see cref="FilesCallerOverride"/> first; else from the kernel principal, the
 /// tenant its trusted issuer or API key stamped (<see cref="ICurrentPrincipal.Partition"/>), else the ambient tenant (be

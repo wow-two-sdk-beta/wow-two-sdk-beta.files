@@ -11,8 +11,8 @@
 2. `engineering/planning/version-track/v0.1/v0.1.md` — the active version.
 3. `engineering/planning/backlog.md`, then the analyses that pick the next slice:
    `engineering/research/files-analysis-2026-10/t10-console.md` § 6 and `t11-next-and-shares.md`.
-4. Conventions: the repo docs cite `wow-two-ws/conventions/…`, which this checkout lacks. Clone the public hub
-   `https://github.com/wow-two/wow-two-ws` read-only beside the repo and open `conventions/conventions.md` (the index)
+4. Conventions: the repo docs cite `wod-ws/conventions/…`, which this checkout lacks. Clone the public hub
+   `https://github.com/wod-hq/wod-ws` read-only beside the repo and open `conventions/conventions.md` (the index)
    before touching code, structure or planning. Its `workbench/` is empty: managed repos are not in it.
 
 ## State
@@ -23,7 +23,7 @@
 - Pins: be sdk `10.0.88-beta` (`BackendSdkVersion`), fe sdk `0.0.32`.
 - Packages: NuGet policy, npm `0.0.1`, npm trust and `PUBLISH_PACKAGES=true` are set. Auto mode refused the agent's
   dispatch, so the developer runs the first publish:
-  `gh workflow run publish-packages.yml -R wow-two-sdk-beta/wow-two-sdk-beta.files --ref main`. npm drops the trust
+  `gh workflow run publish-packages.yml -R wod-sdk-beta/wod-sdk-beta.files --ref main`. npm drops the trust
   with no publish by 2026-10-29; NuGet's policy needs a use by 2026-11-03. Any push to `main` touching `packages/`
   publishes too.
 
@@ -47,7 +47,7 @@
 - Git, as the guard enforced locally: subject-only conventional messages, `{type}: {past-tense verb} {what}`, 50–70
   characters, no body; check `git var GIT_AUTHOR_IDENT` names the developer before committing; no force push, no tags
   (CI creates `v*`, `be-v*`, `fe-v*`), no committed package versions.
-- A missing or wrong be sdk API is fixed in `wow-two-sdk-beta/wow-two-sdk-beta.be`, released by its CI, then re-pinned
+- A missing or wrong be sdk API is fixed in `wod-sdk-beta/wod-sdk-beta.be`, released by its CI, then re-pinned
   here — never worked around in Files. That repo is outside this checkout; hand the change to the developer if it
   cannot be cloned and pushed from here.
 - Build traps: `engineering/development/backend-guidelines.md` § Traps.

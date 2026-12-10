@@ -1,8 +1,8 @@
-using WoW.Two.Sdk.Beta.Be.Data.Migrations.Bespoke;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Policies;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Urls;
+using WoD.Sdk.Beta.Be.Data.Migrations.Bespoke;
+using WoD.Sdk.Beta.Be.Files.Module.Policies;
+using WoD.Sdk.Beta.Be.Files.Module.Urls;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Module;
+namespace WoD.Sdk.Beta.Be.Files.Module;
 
 /// <summary>Holds the settings of the in-process Files module.</summary>
 public sealed class FilesModuleOptions

@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Files.Formats.Types;
+namespace WoD.Sdk.Beta.Be.Files.Formats.Types;
 
 /// <summary>Refers to what a file of a type can do when a browser or an operating system opens it.</summary>
 public enum FileRisk

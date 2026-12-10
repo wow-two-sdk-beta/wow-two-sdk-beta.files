@@ -5,10 +5,10 @@ using AwesomeAssertions;
 using Microsoft.AspNetCore.Http;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Options;
-using WoW.Two.Sdk.Beta.Be.Files.Client;
-using WoW.Two.Sdk.Beta.Be.Files.Client.Transport;
-using WoW.Two.Sdk.Beta.Be.Http.Auth.OAuth2;
-using WoW.Two.Sdk.Beta.Be.Identity.Testing;
+using WoD.Sdk.Beta.Be.Files.Client;
+using WoD.Sdk.Beta.Be.Files.Client.Transport;
+using WoD.Sdk.Beta.Be.Http.Auth.OAuth2;
+using WoD.Sdk.Beta.Be.Identity.Testing;
 
 namespace Files.Tests.Unit.Client;
 

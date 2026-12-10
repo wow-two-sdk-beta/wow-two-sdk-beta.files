@@ -1,6 +1,6 @@
-using WoW.Two.Sdk.Beta.Be.Foundation.Results;
+using WoD.Sdk.Beta.Be.Foundation.Results;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Store;
+namespace WoD.Sdk.Beta.Be.Files.Store;
 
 /// <summary>Integrates the Files store — read, list, change, delete and restore files — in process or over the service.</summary>
 /// <remarks>Every call acts for the current principal and sees only its tenant's files.</remarks>

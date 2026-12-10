@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Files;
+namespace WoD.Sdk.Beta.Be.Files;
 
 /// <summary>Holds the OAuth scopes a Files instance accepts: what the calling app may ask of it. Identity puts every scope
 /// a client may use on Files into each of its tokens (t8 C3).</summary>

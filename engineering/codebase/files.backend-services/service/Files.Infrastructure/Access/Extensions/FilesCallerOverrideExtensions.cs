@@ -1,5 +1,5 @@
 using Files.Application.Access.Models;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Callers;
+using WoD.Sdk.Beta.Be.Files.Module.Callers;
 
 namespace Files.Infrastructure.Access.Extensions;
 

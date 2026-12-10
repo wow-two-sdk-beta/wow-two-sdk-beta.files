@@ -1,6 +1,6 @@
 using Microsoft.Extensions.Options;
-using WoW.Two.Sdk.Beta.Be.Files;
-using WoW.Two.Sdk.Beta.Be.Identity.ApiKeys;
+using WoD.Sdk.Beta.Be.Files;
+using WoD.Sdk.Beta.Be.Identity.ApiKeys;
 
 namespace Files.Api.Auth;
 

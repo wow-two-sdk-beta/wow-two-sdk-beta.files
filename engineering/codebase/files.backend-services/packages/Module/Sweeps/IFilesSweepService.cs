@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Files.Module.Sweeps;
+namespace WoD.Sdk.Beta.Be.Files.Module.Sweeps;
 
 /// <summary>Defines the sweep that purges what the store no longer keeps: deleted files past retention, expired
 /// files, and bytes no file uses.</summary>

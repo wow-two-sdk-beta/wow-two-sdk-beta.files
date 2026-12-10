@@ -4,12 +4,12 @@ using Files.Tests.Lanes;
 using Files.Tests.Integration.Files;
 using Microsoft.Extensions.DependencyInjection;
 using SkiaSharp;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Delivery;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Sweeps;
-using WoW.Two.Sdk.Beta.Be.Files.Store;
-using WoW.Two.Sdk.Beta.Be.Files.Uploads;
-using WoW.Two.Sdk.Beta.Be.Files.Urls;
-using WoW.Two.Sdk.Beta.Be.Foundation.Results;
+using WoD.Sdk.Beta.Be.Files.Module.Delivery;
+using WoD.Sdk.Beta.Be.Files.Module.Sweeps;
+using WoD.Sdk.Beta.Be.Files.Store;
+using WoD.Sdk.Beta.Be.Files.Uploads;
+using WoD.Sdk.Beta.Be.Files.Urls;
+using WoD.Sdk.Beta.Be.Foundation.Results;
 using static Files.Tests.Integration.Files.ModuleHarness;
 
 namespace Files.Tests.Integration.Variants;

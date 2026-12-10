@@ -2,10 +2,10 @@ using System.Web;
 using AwesomeAssertions;
 using Microsoft.Extensions.Options;
 using Microsoft.Extensions.Time.Testing;
-using WoW.Two.Sdk.Beta.Be.Files.Module;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Urls;
-using WoW.Two.Sdk.Beta.Be.Files.Store;
-using WoW.Two.Sdk.Beta.Be.Files.Urls;
+using WoD.Sdk.Beta.Be.Files.Module;
+using WoD.Sdk.Beta.Be.Files.Module.Urls;
+using WoD.Sdk.Beta.Be.Files.Store;
+using WoD.Sdk.Beta.Be.Files.Urls;
 
 namespace Files.Tests.Unit.Module;
 

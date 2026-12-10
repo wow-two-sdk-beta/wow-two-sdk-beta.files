@@ -1,10 +1,10 @@
 using Microsoft.AspNetCore.Builder;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Routing;
-using WoW.Two.Sdk.Beta.Be.Mediator;
-using WoW.Two.Sdk.Beta.Be.Web.SecureHeaders;
+using WoD.Sdk.Beta.Be.Mediator;
+using WoD.Sdk.Beta.Be.Web.SecureHeaders;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Server.Delivery;
+namespace WoD.Sdk.Beta.Be.Files.Server.Delivery;
 
 /// <summary>Maps the content host's routes over the Files module.</summary>
 public static class FilesDeliveryEndpointRouteBuilderExtensions

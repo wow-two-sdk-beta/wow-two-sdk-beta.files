@@ -1,8 +1,8 @@
-using WoW.Two.Sdk.Beta.Be.Files.Module.Imports.Queries;
-using WoW.Two.Sdk.Beta.Be.Mediator.Cqrs;
-using WoW.Two.Sdk.Beta.Be.Mediator.Result;
+using WoD.Sdk.Beta.Be.Files.Module.Imports.Queries;
+using WoD.Sdk.Beta.Be.Mediator.Cqrs;
+using WoD.Sdk.Beta.Be.Mediator.Result;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Module.Imports.QueryHandlers;
+namespace WoD.Sdk.Beta.Be.Files.Module.Imports.QueryHandlers;
 
 /// <inheritdoc />
 internal sealed class GetFileImportQueryHandler(IFilesImportsService imports)

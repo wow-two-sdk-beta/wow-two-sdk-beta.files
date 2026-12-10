@@ -4,7 +4,7 @@ using System.Text;
 using System.Text.Json;
 using Microsoft.Extensions.Options;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Module.Imports;
+namespace WoD.Sdk.Beta.Be.Files.Module.Imports;
 
 /// <summary>Issues and reads import tokens: <c>fimp_{payload}.{mac}</c>, the payload base64url JSON
 /// <c>{ "imp": id, "ten": tenant, "exp": unix seconds }</c>, the mac base64url HMAC-SHA256 over the payload text under a key

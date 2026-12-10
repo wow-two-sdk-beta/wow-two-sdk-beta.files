@@ -1,8 +1,8 @@
 using System.Globalization;
 using System.Text.Json;
-using WoW.Two.Sdk.Beta.Be.Files.Store;
+using WoD.Sdk.Beta.Be.Files.Store;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Formats.Types;
+namespace WoD.Sdk.Beta.Be.Files.Formats.Types;
 
 /// <summary>Parses the registry's JSON (<c>Registry/file-types.json</c>) into file types.</summary>
 internal static class FileTypeTableParser

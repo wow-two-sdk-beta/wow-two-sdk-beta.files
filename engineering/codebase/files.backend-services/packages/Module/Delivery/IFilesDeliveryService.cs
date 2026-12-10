@@ -1,7 +1,7 @@
-using WoW.Two.Sdk.Beta.Be.Files.Store;
-using WoW.Two.Sdk.Beta.Be.Foundation.Results;
+using WoD.Sdk.Beta.Be.Files.Store;
+using WoD.Sdk.Beta.Be.Foundation.Results;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Module.Delivery;
+namespace WoD.Sdk.Beta.Be.Files.Module.Delivery;
 
 /// <summary>Defines what the content host serves: the file a signed or public URL names, then its bytes.</summary>
 /// <remarks>No caller is involved: a signed URL carries its own authorization, and a public URL needs none.</remarks>

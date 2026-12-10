@@ -1,16 +1,16 @@
 using System.Globalization;
 using Microsoft.AspNetCore.Http;
-using WoW.Two.Sdk.Beta.Be.Files.Formats.Types;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Delivery;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Delivery.Models;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Delivery.Queries;
-using WoW.Two.Sdk.Beta.Be.Files.Store;
-using WoW.Two.Sdk.Beta.Be.Files.Urls;
-using WoW.Two.Sdk.Beta.Be.Foundation.Errors;
-using WoW.Two.Sdk.Beta.Be.Mediator;
-using WoW.Two.Sdk.Beta.Be.Mediator.Result;
+using WoD.Sdk.Beta.Be.Files.Formats.Types;
+using WoD.Sdk.Beta.Be.Files.Module.Delivery;
+using WoD.Sdk.Beta.Be.Files.Module.Delivery.Models;
+using WoD.Sdk.Beta.Be.Files.Module.Delivery.Queries;
+using WoD.Sdk.Beta.Be.Files.Store;
+using WoD.Sdk.Beta.Be.Files.Urls;
+using WoD.Sdk.Beta.Be.Foundation.Errors;
+using WoD.Sdk.Beta.Be.Mediator;
+using WoD.Sdk.Beta.Be.Mediator.Result;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Server.Delivery;
+namespace WoD.Sdk.Beta.Be.Files.Server.Delivery;
 
 /// <summary>Serves files on the content host: private ones through signed URLs, public ones at immutable URLs; one
 /// byte range, entity tags, and the user-content headers on every answer.</summary>

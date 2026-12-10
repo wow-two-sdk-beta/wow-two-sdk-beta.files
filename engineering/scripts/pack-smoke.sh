@@ -33,18 +33,18 @@ cat > "$consumer/Consumer.csproj" <<XML
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="WoW2.Sdk.Beta.Be.Files.Module" Version="$version" />
-    <PackageReference Include="WoW2.Sdk.Beta.Be.Files.Client" Version="$version" />
-    <PackageReference Include="WoW2.Sdk.Beta.Be.Files.Testing" Version="$version" />
+    <PackageReference Include="WoD.Sdk.Beta.Be.Files.Module" Version="$version" />
+    <PackageReference Include="WoD.Sdk.Beta.Be.Files.Client" Version="$version" />
+    <PackageReference Include="WoD.Sdk.Beta.Be.Files.Testing" Version="$version" />
   </ItemGroup>
 </Project>
 XML
 
 cat > "$consumer/Program.cs" <<CS
 using Microsoft.Extensions.DependencyInjection;
-using WoW.Two.Sdk.Beta.Be.Files.Client;
-using WoW.Two.Sdk.Beta.Be.Files.Module;
-using WoW.Two.Sdk.Beta.Be.Files.Testing.Files;
+using WoD.Sdk.Beta.Be.Files.Client;
+using WoD.Sdk.Beta.Be.Files.Module;
+using WoD.Sdk.Beta.Be.Files.Testing.Files;
 
 var formOne = new ServiceCollection();
 formOne.AddFiles().Configure(options => options.ConnectionString = "Data Source=:memory:");

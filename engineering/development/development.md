@@ -7,4 +7,4 @@ Repository-specific development guidance:
 - [Iterations](iteration-guide.md): planning and acceptance workflow.
 - [Rules](rules.md): working rules for agents in this repo.
 
-Rules: wow-two-ws/conventions/development/
+Rules: wod-ws/conventions/development/

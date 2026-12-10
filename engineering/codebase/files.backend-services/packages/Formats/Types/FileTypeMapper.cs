@@ -1,6 +1,6 @@
 using System.Reflection;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Formats.Types;
+namespace WoD.Sdk.Beta.Be.Files.Formats.Types;
 
 /// <summary>Maps extensions, file names, content types and leading bytes to file types, over the registry's rows.</summary>
 /// <remarks>Immutable once built; safe to share. Lookups ignore case and a leading dot.</remarks>

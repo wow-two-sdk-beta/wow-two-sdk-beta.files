@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Files.Module.Blobs;
+namespace WoD.Sdk.Beta.Be.Files.Module.Blobs;
 
 /// <summary>Serializes the work on one blob — an upload reusing or storing it, the sweep deleting it — through 64
 /// striped locks keyed by SHA-256, so the sweep never deletes bytes an upload is reusing.</summary>

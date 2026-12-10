@@ -1,6 +1,6 @@
-using WoW.Two.Sdk.Beta.Be.Foundation.Results;
+using WoD.Sdk.Beta.Be.Foundation.Results;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Audit;
+namespace WoD.Sdk.Beta.Be.Files.Audit;
 
 /// <summary>Integrates the Files audit trail — who uploaded, read, changed, deleted or restored the tenant's files — in
 /// process or over the service.</summary>

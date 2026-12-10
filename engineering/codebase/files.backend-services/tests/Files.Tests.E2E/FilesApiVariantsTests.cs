@@ -2,7 +2,7 @@ using System.Net;
 using System.Net.Http.Headers;
 using System.Net.Http.Json;
 using AwesomeAssertions;
-using WoW.Two.Sdk.Beta.Be.Files.Testing.Files;
+using WoD.Sdk.Beta.Be.Files.Testing.Files;
 
 namespace Files.Tests.E2E;
 

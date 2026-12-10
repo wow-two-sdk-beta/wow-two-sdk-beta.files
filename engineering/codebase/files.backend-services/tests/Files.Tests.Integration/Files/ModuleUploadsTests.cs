@@ -2,9 +2,9 @@ using AwesomeAssertions;
 using Files.Tests.Lanes;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Persistence;
-using WoW.Two.Sdk.Beta.Be.Files.Store;
-using WoW.Two.Sdk.Beta.Be.Foundation.Errors;
+using WoD.Sdk.Beta.Be.Files.Module.Persistence;
+using WoD.Sdk.Beta.Be.Files.Store;
+using WoD.Sdk.Beta.Be.Foundation.Errors;
 using static Files.Tests.Integration.Files.ModuleHarness;
 
 namespace Files.Tests.Integration.Files;
@@ -52,7 +52,7 @@ public abstract class ModuleUploadsTests(IFilesLane lane) : IAsyncLifetime
     {
         await using var scope = harness.As("t1", appId: "gallery", subjectId: "ann", organizationId: "acme");
         using var content = new MemoryStream(Jpeg);
-        var file = Value(await scope.ServiceProvider.GetRequiredService<WoW.Two.Sdk.Beta.Be.Files.Uploads.IFileUploadsBroker>()
+        var file = Value(await scope.ServiceProvider.GetRequiredService<WoD.Sdk.Beta.Be.Files.Uploads.IFileUploadsBroker>()
             .UploadAsync(content, new() { Name = "photo", Visibility = FileVisibility.Public }));
 
         file.Should().Match<FileModel>(model =>
@@ -120,12 +120,12 @@ public abstract class ModuleUploadsTests(IFilesLane lane) : IAsyncLifetime
     {
         Error(await harness.UploadAsync(Jpeg, "photo.png", appId: "gallery"));
 
-        var trail = Value(await harness.WithAsync<WoW.Two.Sdk.Beta.Be.Files.Audit.IFileAuditBroker, WoW.Two.Sdk.Beta.Be.Foundation.Results.Result<WoW.Two.Sdk.Beta.Be.Files.Audit.FileAuditPage>>(
-            audit => audit.ListAsync(new WoW.Two.Sdk.Beta.Be.Files.Audit.FileAuditQuery())));
+        var trail = Value(await harness.WithAsync<WoD.Sdk.Beta.Be.Files.Audit.IFileAuditBroker, WoD.Sdk.Beta.Be.Foundation.Results.Result<WoD.Sdk.Beta.Be.Files.Audit.FileAuditPage>>(
+            audit => audit.ListAsync(new WoD.Sdk.Beta.Be.Files.Audit.FileAuditQuery())));
 
-        trail.Items.Should().ContainSingle().Which.Should().Match<WoW.Two.Sdk.Beta.Be.Files.Audit.FileAuditEntryModel>(entry =>
-            entry.Action == WoW.Two.Sdk.Beta.Be.Files.Audit.FileAuditAction.Upload
-            && entry.Outcome == WoW.Two.Sdk.Beta.Be.Files.Audit.FileAuditOutcome.Refused
+        trail.Items.Should().ContainSingle().Which.Should().Match<WoD.Sdk.Beta.Be.Files.Audit.FileAuditEntryModel>(entry =>
+            entry.Action == WoD.Sdk.Beta.Be.Files.Audit.FileAuditAction.Upload
+            && entry.Outcome == WoD.Sdk.Beta.Be.Files.Audit.FileAuditOutcome.Refused
             && entry.ErrorCode == "Validation" && entry.FileId == null && entry.AppId == "gallery" && entry.SubjectId == "user-1");
     }
 
@@ -134,7 +134,7 @@ public abstract class ModuleUploadsTests(IFilesLane lane) : IAsyncLifetime
     {
         await using var scope = harness.As("t1", appId: "gallery");
         using var content = new MemoryStream(Png);
-        var result = await scope.ServiceProvider.GetRequiredService<WoW.Two.Sdk.Beta.Be.Files.Uploads.IFileUploadsBroker>()
+        var result = await scope.ServiceProvider.GetRequiredService<WoD.Sdk.Beta.Be.Files.Uploads.IFileUploadsBroker>()
             .UploadAsync(content, new() { Name = "a.png", AppId = "tools" });
 
         Error(result).Type.Should().Be(AppErrorType.Forbidden);

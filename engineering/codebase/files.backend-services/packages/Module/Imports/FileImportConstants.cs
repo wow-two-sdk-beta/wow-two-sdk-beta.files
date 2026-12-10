@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Files.Module.Imports;
+namespace WoD.Sdk.Beta.Be.Files.Module.Imports;
 
 /// <summary>Holds the names and limits of imports: a product's legacy files moving into a Files tenant
 /// (<c>product/features/imports.md</c>).</summary>

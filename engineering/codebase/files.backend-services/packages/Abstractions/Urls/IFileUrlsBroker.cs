@@ -1,7 +1,7 @@
-using WoW.Two.Sdk.Beta.Be.Files.Store;
-using WoW.Two.Sdk.Beta.Be.Foundation.Results;
+using WoD.Sdk.Beta.Be.Files.Store;
+using WoD.Sdk.Beta.Be.Foundation.Results;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Urls;
+namespace WoD.Sdk.Beta.Be.Files.Urls;
 
 /// <summary>Integrates Files URLs — signed links to private files, stable links to public ones — in process or over the service.</summary>
 /// <remarks>URLs point at the tenant's content host, never at an app's origin.</remarks>

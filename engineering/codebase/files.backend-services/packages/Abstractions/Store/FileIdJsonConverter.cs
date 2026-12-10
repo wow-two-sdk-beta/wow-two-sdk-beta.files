@@ -1,7 +1,7 @@
 using System.Text.Json;
 using System.Text.Json.Serialization;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Store;
+namespace WoD.Sdk.Beta.Be.Files.Store;
 
 /// <summary>Serializes a <see cref="FileId"/> as its canonical string, the form every wire and URL carries.</summary>
 public sealed class FileIdJsonConverter : JsonConverter<FileId>

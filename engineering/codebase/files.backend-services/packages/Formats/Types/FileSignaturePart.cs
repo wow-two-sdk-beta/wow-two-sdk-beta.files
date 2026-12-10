@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Files.Formats.Types;
+namespace WoD.Sdk.Beta.Be.Files.Formats.Types;
 
 /// <summary>Represents bytes a signature expects at one offset.</summary>
 /// <param name="Offset">Where the bytes start, from the start of the file.</param>

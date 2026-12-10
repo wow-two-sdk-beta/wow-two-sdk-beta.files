@@ -1,8 +1,8 @@
 using Files.Api.Auth;
 using Files.Api.Icons;
-using WoW.Two.Sdk.Beta.Be.Data;
-using WoW.Two.Sdk.Beta.Be.Files.Server.Delivery;
-using WoW.Two.Sdk.Beta.Be.Meta;
+using WoD.Sdk.Beta.Be.Data;
+using WoD.Sdk.Beta.Be.Files.Server.Delivery;
+using WoD.Sdk.Beta.Be.Meta;
 
 namespace Files.Api.Configurations;
 

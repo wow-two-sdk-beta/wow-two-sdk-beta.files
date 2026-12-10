@@ -1,6 +1,6 @@
 using Microsoft.AspNetCore.Authorization;
-using WoW.Two.Sdk.Beta.Be.Files;
-using WoW.Two.Sdk.Beta.Be.Identity.CurrentPrincipal;
+using WoD.Sdk.Beta.Be.Files;
+using WoD.Sdk.Beta.Be.Identity.CurrentPrincipal;
 
 namespace Files.Api.Auth;
 

@@ -1,4 +1,4 @@
-# WoW2.Sdk.Beta.Be.Files.Client
+# WoD.Sdk.Beta.Be.Files.Client
 
 Forms 2 and 3 of the Files capability: every Files broker (`IFileUploadsBroker`, `IFileStoreBroker`,
 `IFileReferencesBroker`, `IFileUrlsBroker`, `IFileAuditBroker`) over the running Files service's HTTP API. The product
@@ -6,7 +6,7 @@ changes form by configuration: swap `AddFiles()` for `AddFilesClient(…)` in it
 changes, and the same conformance suite passes on both.
 
 ```bash
-dotnet add package WoW2.Sdk.Beta.Be.Files.Client --prerelease
+dotnet add package WoD.Sdk.Beta.Be.Files.Client --prerelease
 ```
 
 ```csharp

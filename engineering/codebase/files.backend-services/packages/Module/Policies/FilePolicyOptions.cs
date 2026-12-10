@@ -1,6 +1,6 @@
-using WoW.Two.Sdk.Beta.Be.Files.Store;
+using WoD.Sdk.Beta.Be.Files.Store;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Module.Policies;
+namespace WoD.Sdk.Beta.Be.Files.Module.Policies;
 
 /// <summary>Holds what one app may upload and how long its deleted files stay restorable.</summary>
 public sealed class FilePolicyOptions

@@ -5,7 +5,7 @@ The code lives in `files.backend-services/` (.NET) and `files.frontend-services/
 ## Backend
 
 - `FSS.BackendServices.slnx` groups `Packages/`, `Services/` and `Tests/`.
-- `packages/` holds the NuGet family `WoW2.Sdk.Beta.Be.Files.*`: `Abstractions` (the contract), `Formats` (the
+- `packages/` holds the NuGet family `WoD.Sdk.Beta.Be.Files.*`: `Abstractions` (the contract), `Formats` (the
   file-type registry, `Registry/file-types.json`), `Module` (Form 1, with the migration set `files` once per engine,
   `Migrations/{Postgres,Sqlite}/NNN-name/{Apply,Rollback}.sql`),
   `Client` (Forms 2/3), `Server` (delivery and share routes) and `Testing` (fake + conformance suite). Planned packages
@@ -25,10 +25,10 @@ The code lives in `files.backend-services/` (.NET) and `files.frontend-services/
 
 ## Frontend
 
-A pnpm workspace: `packages/fe-files` (`@wow-two-beta/fe-files`, published: `./contracts`, `./icons`, `./kit`) and
+A pnpm workspace: `packages/fe-files` (`@wod-beta/fe-files`, published: `./contracts`, `./icons`, `./kit`) and
 `apps/web` (console at `/`, icon page at `/icons`, hosted pages; private). `fe-files/src/icons/FileTypeTable.ts` is
 generated from the be registry by `pnpm gen:file-types`. `apps/web/vite.icons.ts` writes every icon file
 (`icons/{ext}.svg`, `icons/kinds/{kind}.svg`) into the bundle and serves them in dev; `Files.Api/Icons` answers the
 misses. `scripts/deploy.mjs` copies `apps/web/dist/` to `files.backend-services/service/Files.Api/wwwroot/`.
 
-Rules: wow-two-ws/conventions/development/repo/structure/domain-structure.md
+Rules: wod-ws/conventions/development/repo/structure/domain-structure.md

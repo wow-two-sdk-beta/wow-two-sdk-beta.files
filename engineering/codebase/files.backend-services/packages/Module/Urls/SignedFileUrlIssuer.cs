@@ -2,10 +2,10 @@ using System.Globalization;
 using System.Security.Cryptography;
 using System.Text;
 using Microsoft.Extensions.Options;
-using WoW.Two.Sdk.Beta.Be.Files.Store;
-using WoW.Two.Sdk.Beta.Be.Files.Urls;
+using WoD.Sdk.Beta.Be.Files.Store;
+using WoD.Sdk.Beta.Be.Files.Urls;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Module.Urls;
+namespace WoD.Sdk.Beta.Be.Files.Module.Urls;
 
 /// <summary>Issues and checks the content host's URLs: signed ones for private files, HMAC-SHA256 over the tenant, file,
 /// expiry, disposition and, for a variant, its width; content-addressed ones for public files and variants.</summary>

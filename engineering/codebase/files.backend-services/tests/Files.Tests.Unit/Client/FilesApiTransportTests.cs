@@ -1,8 +1,8 @@
 using System.Net;
 using System.Text;
 using AwesomeAssertions;
-using WoW.Two.Sdk.Beta.Be.Files.Client.Transport;
-using WoW.Two.Sdk.Beta.Be.Foundation.Errors;
+using WoD.Sdk.Beta.Be.Files.Client.Transport;
+using WoD.Sdk.Beta.Be.Foundation.Errors;
 
 namespace Files.Tests.Unit.Client;
 

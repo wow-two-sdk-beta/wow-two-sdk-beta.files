@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Files.Content;
+namespace WoD.Sdk.Beta.Be.Files.Content;
 
 /// <summary>Represents the specification of a file's content.</summary>
 public sealed record FileContentSpec : IHasContentType, IHasContent<ReadOnlyMemory<byte>>

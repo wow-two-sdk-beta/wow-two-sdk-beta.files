@@ -1,10 +1,10 @@
 using System.Reflection;
-using WoW.Two.Sdk.Beta.Be.Files;
-using WoW.Two.Sdk.Beta.Be.Files.Client;
-using WoW.Two.Sdk.Beta.Be.Files.Formats;
-using WoW.Two.Sdk.Beta.Be.Files.Module;
-using WoW.Two.Sdk.Beta.Be.Files.Server.Delivery;
-using WoW.Two.Sdk.Beta.Be.Testing.Architecture;
+using WoD.Sdk.Beta.Be.Files;
+using WoD.Sdk.Beta.Be.Files.Client;
+using WoD.Sdk.Beta.Be.Files.Formats;
+using WoD.Sdk.Beta.Be.Files.Module;
+using WoD.Sdk.Beta.Be.Files.Server.Delivery;
+using WoD.Sdk.Beta.Be.Testing.Architecture;
 
 namespace Files.Tests.Architecture.Naming;
 

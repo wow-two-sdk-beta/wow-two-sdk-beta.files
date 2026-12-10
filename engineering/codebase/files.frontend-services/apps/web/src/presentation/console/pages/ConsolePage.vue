@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { Badge, Card } from '@wow-two-beta/fe/presentation/display';
-import { FileIcon } from '@wow-two-beta/fe-files/icons';
+import { InertPill, Card } from '@wod-beta/fe/presentation/display';
+import { FileIcon } from '@wod-beta/fe-files/icons';
 import { RouterLink } from 'vue-router';
 import { useSystemStatus } from '../../../application/system/UseSystemStatus';
 import brandMarkDark from '../assets/brand-mark-dark.svg?no-inline';
@@ -22,10 +22,10 @@ const { status } = useSystemStatus();
         Files console
       </h1>
       <div class="contents" aria-label="App version">
-        <Badge>app {{ appVersion }}</Badge>
+        <InertPill>app {{ appVersion }}</InertPill>
       </div>
       <div v-if="status" class="contents" aria-label="API version">
-        <Badge>api {{ status.version }}</Badge>
+        <InertPill>api {{ status.version }}</InertPill>
       </div>
     </header>
 

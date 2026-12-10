@@ -1,12 +1,12 @@
-# wow-two-sdk-beta.files — Backend Development Guidelines
+# wod-sdk-beta.files — Backend Development Guidelines
 
-Defer to wow-two-ws/conventions/development/backend/ and the domain repo shape in
-wow-two-ws/conventions/development/repo/structure/domain-structure.md. Repo deltas:
+Defer to wod-ws/conventions/development/backend/ and the domain repo shape in
+wod-ws/conventions/development/repo/structure/domain-structure.md. Repo deltas:
 
 - `packages/*` are the NuGet family: packable, XML docs, warnings as errors, a `README.md` beside each csproj (all set
   by path in `Directory.Build.props`). `service/` and `tests/` are not packable.
-- A new package is a `packages/{Layer}/WoW.Two.Sdk.Beta.Be.Files.{Layer}.csproj`; its id drops `.Two` (`WoW2.…`), its
-  namespaces root at `WoW.Two.Sdk.Beta.Be.Files`, and its row joins `engineering/architecture/package-registry.md`.
+- A new package is a `packages/{Layer}/WoD.Sdk.Beta.Be.Files.{Layer}.csproj`; its id drops `.Two` (`WoD.…`), its
+  namespaces root at `WoD.Sdk.Beta.Be.Files`, and its row joins `engineering/architecture/package-registry.md`.
 - The contract (`Abstractions`) holds no DI registration, options binding or I/O; a new broker member gets a
   conformance case in `packages/Testing` that every implementation passes.
 - Store: PostgreSQL 18 through `DatabaseSettings:ConnectionString` (`DB_CONNECTION` wins); `DatabaseSettings:Provider`
@@ -15,7 +15,7 @@ wow-two-ws/conventions/development/repo/structure/domain-structure.md. Repo delt
   its own. The schema is the migration set `files` (`AddFilesMigrations`, history `files_migration_history`), written
   once per engine: a schema change is a pair in both `packages/Module/Migrations/Postgres/NNN-name/` and
   `Migrations/Sqlite/NNN-name/` under one ordinal, and `FilesDbContext` maps both shapes; never edit an applied one.
-- PostgreSQL shape (wow-two-ws `persistence/database/postgres/postgres.md`): `uuid` ids (the entities keep lowercase
+- PostgreSQL shape (wod-ws `persistence/database/postgres/postgres.md`): `uuid` ids (the entities keep lowercase
   strings, converted in the context), `timestamptz` instants named `*_at` (`*_at_utc` on SQLite), native enums with
   snake_case labels (`files_file_kind`, …; SQLite stores the member names), `varchar(n)` where the contract sets a
   limit, `text` where callers set none. A new enum member is an `ALTER TYPE … ADD VALUE` migration; the Migrations tier

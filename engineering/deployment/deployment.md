@@ -1,6 +1,6 @@
 # deployment/
 
-How wow-two-sdk-beta.files's service ships. Descriptor format: wow-two-ws/conventions/deployment/descriptor/deploy-descriptor.md.
+How wod-sdk-beta.files's service ships. Descriptor format: wod-ws/conventions/deployment/descriptor/deploy-descriptor.md.
 The packages ship separately, from `publish-packages.yml` (`engineering/scripts/scripts.md`).
 
 | File | Role |
@@ -12,7 +12,7 @@ The packages ship separately, from `publish-packages.yml` (`engineering/scripts/
 ## Contract with Wheelhouse
 
 - Image: `ghcr.io/<owner>/<repo>/fss`, published by `.github/workflows/publish-docker-image.yml` through the shared
-  `delivery.yml` of `wow-two-platform.pipelines` (pinned `v0.15.0`); CI never deploys. It carries the typed
+  `delivery.yml` of `wod-platform.pipelines` (pinned `v0.15.0`); CI never deploys. It carries the typed
   setting keys (`settings.keys`) into the bundle, and `generate` for the operator key (since `v0.14.0`).
 - Version: `X.Y` from the newest `planning/version-track/v{X.Y}/`; the image tag and `GET /api/system/status` report the
   same `X.Y.Z`, plus the build's commit after a `+`. Package releases (`be-v*`, `fe-v*`) never move it.

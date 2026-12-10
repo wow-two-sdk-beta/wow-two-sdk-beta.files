@@ -26,5 +26,5 @@ public static class FilesAuthConstants
 
     /// <summary>Holds the audience the token scheme is registered with; never accepted, since every trusted issuer the
     /// resolver returns names its own audiences.</summary>
-    internal const string UnsetAudience = "urn:wow2:files:audience-per-issuer";
+    internal const string UnsetAudience = "urn:wod:files:audience-per-issuer";
 }

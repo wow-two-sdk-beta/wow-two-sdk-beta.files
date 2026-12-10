@@ -1,11 +1,11 @@
 using Microsoft.EntityFrameworkCore;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Blobs;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Persistence;
-using WoW.Two.Sdk.Beta.Be.Files.Store;
-using WoW.Two.Sdk.Beta.Be.Foundation.Results;
-using WoW.Two.Sdk.Beta.Be.Storage.Core;
+using WoD.Sdk.Beta.Be.Files.Module.Blobs;
+using WoD.Sdk.Beta.Be.Files.Module.Persistence;
+using WoD.Sdk.Beta.Be.Files.Store;
+using WoD.Sdk.Beta.Be.Foundation.Results;
+using WoD.Sdk.Beta.Be.Storage.Core;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Module.Store;
+namespace WoD.Sdk.Beta.Be.Files.Module.Store;
 
 /// <summary>Opens a stored file's bytes, or a variant's, from the blob store, whole or a range, for the store broker and
 /// delivery.</summary>

@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Files.Module.Imports;
+namespace WoD.Sdk.Beta.Be.Files.Module.Imports;
 
 /// <summary>Defines the import token: Files' own credential for one import, never an Identity token.</summary>
 public interface IFileImportTokenService

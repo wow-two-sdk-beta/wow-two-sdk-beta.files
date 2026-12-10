@@ -1,4 +1,4 @@
-using WoW.Two.Sdk.Beta.Be.Files.Store;
+using WoD.Sdk.Beta.Be.Files.Store;
 
 namespace Files.Application.Files.Models;
 

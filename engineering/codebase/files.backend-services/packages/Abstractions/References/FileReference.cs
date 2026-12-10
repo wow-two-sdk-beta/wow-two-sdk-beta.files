@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Files.References;
+namespace WoD.Sdk.Beta.Be.Files.References;
 
 /// <summary>Names a record that uses a file; a file lives while any reference does.</summary>
 /// <param name="RecordType">The record's type, product-qualified: <c>catalogue.product</c>.</param>

@@ -2,11 +2,11 @@ using System.Security.Cryptography;
 using Files.Tests.Lanes;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Time.Testing;
-using WoW.Two.Sdk.Beta.Be.Files.Module;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Imports;
-using WoW.Two.Sdk.Beta.Be.Foundation.Results;
-using WoW.Two.Sdk.Beta.Be.Storage.Core;
-using WoW.Two.Sdk.Beta.Be.Storage.FileSystem;
+using WoD.Sdk.Beta.Be.Files.Module;
+using WoD.Sdk.Beta.Be.Files.Module.Imports;
+using WoD.Sdk.Beta.Be.Foundation.Results;
+using WoD.Sdk.Beta.Be.Storage.Core;
+using WoD.Sdk.Beta.Be.Storage.FileSystem;
 
 namespace Files.Tests.Integration.Imports;
 

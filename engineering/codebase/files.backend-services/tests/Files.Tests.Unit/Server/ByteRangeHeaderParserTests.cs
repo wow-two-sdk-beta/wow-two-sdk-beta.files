@@ -1,7 +1,7 @@
-using WoW.Two.Sdk.Beta.Be.Files.Module.Delivery;
+using WoD.Sdk.Beta.Be.Files.Module.Delivery;
 using AwesomeAssertions;
-using WoW.Two.Sdk.Beta.Be.Files.Server.Delivery;
-using WoW.Two.Sdk.Beta.Be.Files.Store;
+using WoD.Sdk.Beta.Be.Files.Server.Delivery;
+using WoD.Sdk.Beta.Be.Files.Store;
 
 namespace Files.Tests.Unit.Server;
 

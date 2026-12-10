@@ -1,10 +1,10 @@
-using WoW.Two.Sdk.Beta.Be.Files.Module.Delivery.Models;
-using WoW.Two.Sdk.Beta.Be.Files.Store;
-using WoW.Two.Sdk.Beta.Be.Foundation.Errors;
-using WoW.Two.Sdk.Beta.Be.Foundation.Results;
-using WoW.Two.Sdk.Beta.Be.Mediator.Result;
+using WoD.Sdk.Beta.Be.Files.Module.Delivery.Models;
+using WoD.Sdk.Beta.Be.Files.Store;
+using WoD.Sdk.Beta.Be.Foundation.Errors;
+using WoD.Sdk.Beta.Be.Foundation.Results;
+using WoD.Sdk.Beta.Be.Mediator.Result;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Module.Delivery;
+namespace WoD.Sdk.Beta.Be.Files.Module.Delivery;
 
 /// <summary>Applies content preconditions and opens the authorized representation for the HTTP adapter.</summary>
 internal sealed class FileDeliveryReader(IFilesDeliveryService delivery)

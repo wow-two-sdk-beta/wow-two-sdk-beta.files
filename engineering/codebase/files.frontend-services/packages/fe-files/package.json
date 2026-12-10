@@ -1,12 +1,12 @@
 {
-  "name": "@wow-two-beta/fe-files",
+  "name": "@wod-beta/fe-files",
   "version": "0.0.0",
   "description": "Files domain UI: the TypeScript mirror of the Files contract and the file icon pack.",
   "type": "module",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/wow-two-sdk-beta/wow-two-sdk-beta.files.git",
+    "url": "git+https://github.com/wod-sdk-beta/wod-sdk-beta.files.git",
     "directory": "engineering/codebase/files.frontend-services/packages/fe-files"
   },
   "files": [
@@ -38,14 +38,14 @@
     "gen:file-types": "node scripts/gen-file-types.mjs"
   },
   "peerDependencies": {
-    "@wow-two-beta/fe": ">=0.0.32 <0.1.0",
+    "@wod-beta/fe": ">=0.0.88 <0.1.0",
     "vue": "^3.5.0"
   },
   "devDependencies": {
     "@eslint/js": "^9.14.0",
     "@vitejs/plugin-vue": "^5.2.1",
     "@vue/test-utils": "^2.4.6",
-    "@wow-two-beta/fe": "0.0.32",
+    "@wod-beta/fe": "0.0.88",
     "eslint": "^9.14.0",
     "eslint-plugin-vue": "^9.32.0",
     "globals": "^16.0.0",

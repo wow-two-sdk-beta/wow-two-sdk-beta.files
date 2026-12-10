@@ -1,12 +1,12 @@
-# wow-two-sdk-beta.files — Contract
+# wod-sdk-beta.files — Contract
 
 *Last updated: 2026-11-09*
 
 > One broker set, the same in every form: a product moves between Form 1, an owner instance and the shared files host
-> by configuration only. Rules: wow-two-ws/conventions/development/capability-forms.md § Contract. Design evidence:
+> by configuration only. Rules: wod-ws/conventions/development/capability-forms.md § Contract. Design evidence:
 > [T4](../research/files-analysis-2026-10/t4-contract.md).
 
-- Types live in `packages/Abstractions`, namespace root `WoW.Two.Sdk.Beta.Be.Files`.
+- Types live in `packages/Abstractions`, namespace root `WoD.Sdk.Beta.Be.Files`.
 - Brokers carry the `Broker` suffix per the broker construct (T4 named them `IFileUploads` and so on).
 - The file model is `FileModel`, not T4's `FileInfo`, which collides with `System.IO.FileInfo` under implicit usings.
 - Every call acts for the current principal and sees only its tenant's files; results use the kernel `Result` and

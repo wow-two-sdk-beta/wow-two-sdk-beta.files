@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Files.Module.Persistence;
+namespace WoD.Sdk.Beta.Be.Files.Module.Persistence;
 
 /// <summary>Represents one image variant of a stored file; its bytes are a tenant blob like any file's, keyed by their
 /// own SHA-256.</summary>

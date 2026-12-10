@@ -1,4 +1,4 @@
-# WoW2.Sdk.Beta.Be.Files.Formats
+# WoD.Sdk.Beta.Be.Files.Formats
 
 The Files file-type registry: what a file is, from its name and its bytes.
 
@@ -15,7 +15,7 @@ var file = FileContentValidator.Default.Validate(upload.FileName, upload.Content
 ```
 
 ```bash
-dotnet add package WoW2.Sdk.Beta.Be.Files.Formats --prerelease
+dotnet add package WoD.Sdk.Beta.Be.Files.Formats --prerelease
 ```
 
-Source: https://github.com/wow-two-sdk-beta/wow-two-sdk-beta.files
+Source: https://github.com/wod-sdk-beta/wod-sdk-beta.files

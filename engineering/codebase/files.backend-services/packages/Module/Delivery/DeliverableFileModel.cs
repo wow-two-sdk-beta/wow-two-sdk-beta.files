@@ -1,8 +1,8 @@
-using WoW.Two.Sdk.Beta.Be.Files.Formats.Types;
-using WoW.Two.Sdk.Beta.Be.Files.Store;
-using WoW.Two.Sdk.Beta.Be.Files.Urls;
+using WoD.Sdk.Beta.Be.Files.Formats.Types;
+using WoD.Sdk.Beta.Be.Files.Store;
+using WoD.Sdk.Beta.Be.Files.Urls;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Module.Delivery;
+namespace WoD.Sdk.Beta.Be.Files.Module.Delivery;
 
 /// <summary>Represents a file a content-host request may receive: what to serve, and how.</summary>
 public sealed record DeliverableFileModel

@@ -1,4 +1,4 @@
-# @wow-two-beta/fe-files
+# @wod-beta/fe-files
 
 The Files domain's UI package:
 
@@ -7,12 +7,12 @@ The Files domain's UI package:
 - **Icons** — an icon for any file extension, from the be registry; usable without a Files instance.
 
 ```bash
-pnpm add @wow-two-beta/fe-files @wow-two-beta/fe vue
+pnpm add @wod-beta/fe-files @wod-beta/fe vue
 ```
 
 ```ts
-import { FileIcon, fileTypeOf } from '@wow-two-beta/fe-files/icons';
-import { FilesRouteConstants, type FileModel } from '@wow-two-beta/fe-files/contracts';
+import { FileIcon, fileTypeOf } from '@wod-beta/fe-files/icons';
+import { FilesRouteConstants, type FileModel } from '@wod-beta/fe-files/contracts';
 ```
 
 | Export | Holds |

@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Files.Module.Store;
+namespace WoD.Sdk.Beta.Be.Files.Module.Store;
 
 /// <summary>Reads a window of another stream — <c>length</c> bytes from <c>from</c> — and disposes it when done.</summary>
 internal sealed class RangeReadStream : Stream

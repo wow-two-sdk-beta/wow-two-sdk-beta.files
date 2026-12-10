@@ -2,13 +2,13 @@ using System.Security.Cryptography;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Logging;
 using Microsoft.Extensions.Options;
-using WoW.Two.Sdk.Beta.Be.Files.Formats.Types;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Blobs;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Persistence;
-using WoW.Two.Sdk.Beta.Be.Files.Module.Store;
-using WoW.Two.Sdk.Beta.Be.Media.Images;
+using WoD.Sdk.Beta.Be.Files.Formats.Types;
+using WoD.Sdk.Beta.Be.Files.Module.Blobs;
+using WoD.Sdk.Beta.Be.Files.Module.Persistence;
+using WoD.Sdk.Beta.Be.Files.Module.Store;
+using WoD.Sdk.Beta.Be.Media.Images;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Module.Variants;
+namespace WoD.Sdk.Beta.Be.Files.Module.Variants;
 
 /// <summary>Makes a stored image's variants: one WebP per policy width no wider than the source, upright, without
 /// metadata, keeping the aspect ratio; each stored once per tenant under its own content-hash key, with its row.</summary>

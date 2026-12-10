@@ -3,8 +3,8 @@ using Files.Application.Status.Models;
 using Files.Application.Status.Queries;
 using Files.Infrastructure.Status.Services;
 using Microsoft.Extensions.Hosting;
-using WoW.Two.Sdk.Beta.Be.Mediator.Cqrs;
-using WoW.Two.Sdk.Beta.Be.Mediator.Result;
+using WoD.Sdk.Beta.Be.Mediator.Cqrs;
+using WoD.Sdk.Beta.Be.Mediator.Result;
 
 namespace Files.Infrastructure.Status.QueryHandlers;
 

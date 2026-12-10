@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Files.Audit;
+namespace WoD.Sdk.Beta.Be.Files.Audit;
 
 /// <summary>Represents one page of the audit trail.</summary>
 /// <param name="Items">The entries on this page, newest first.</param>

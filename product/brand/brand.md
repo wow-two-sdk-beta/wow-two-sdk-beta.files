@@ -15,7 +15,7 @@
 - light surfaces use navy `#23324F` and green `#0D7350`. Dark surfaces use off-white `#F5FCF9` and mint `#67E1AB`.
 - allow clear space of one quarter of the visible height around standalone placements.
 - use a `16` CSS px slot or larger. The touch icon uses an opaque evergreen `#182520` carrier.
-- shared geometry follows `wow-two-ws/conventions/design/identity/logo-system.md`.
+- shared geometry follows `wod-ws/conventions/design/identity/logo-system.md`.
 
 ## Source and exports
 

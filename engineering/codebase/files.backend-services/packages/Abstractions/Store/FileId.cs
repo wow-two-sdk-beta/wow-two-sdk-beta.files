@@ -1,6 +1,6 @@
 using System.Text.Json.Serialization;
 
-namespace WoW.Two.Sdk.Beta.Be.Files.Store;
+namespace WoD.Sdk.Beta.Be.Files.Store;
 
 /// <summary>Represents a file's identity: a UUIDv7 the instance assigns, which survives every tenant move.</summary>
 /// <param name="Value">The underlying UUID.</param>

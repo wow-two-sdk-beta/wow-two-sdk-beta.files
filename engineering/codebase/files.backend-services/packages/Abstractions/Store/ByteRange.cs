@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Files.Store;
+namespace WoD.Sdk.Beta.Be.Files.Store;
 
 /// <summary>Selects bytes of a file, as an HTTP <c>Range</c> header does.</summary>
 /// <param name="From">The first byte, zero-based.</param>
