@@ -64,6 +64,7 @@ Shape: wow-two-ws/conventions/planning/version-track/version-track.md
 
 | Item | Type | Notes |
 |---|---|---|
+| Every image preset by default | feature | generate every preset (`s1`–`s5`) on upload without the caller naming them, and serve the nearest ready size while a variant is still pending. SCFD then drops its image policy table (developer, 2026-12-03) |
 | Queued image compaction | feature | Resolve a media category preset or a request override, keep the original, and generate compressed variants in a retryable job. Publish durable `VariantReady` events with stable Files references that products can resolve through the Files API. Research formats, dimensions and quality before choosing presets. |
 | EXIF strip on public images, orientation fix | feature | P1 |
 | BlurHash and dominant color for placeholders | feature | P1 |
