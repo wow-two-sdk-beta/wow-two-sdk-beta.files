@@ -38,8 +38,11 @@ engineering/             ← the HOW
   only hosting, the HTTP mirror of the contract and the hosted pages.
 - Package versions come from tags (`be-v*` NuGet, `fe-v*` npm) in `publish-packages.yml`; never commit a version,
   never create a GitHub Release for a package tag. The image version comes from the version track (`v*`).
-- Core is pinned (`BackendSdkVersion`, the exact `@wod-beta/fe`); a needed core change goes to core first, then the
+- Core is pinned (`BackendSdkVersion`, the exact `@wod-sdk-beta/fe`); a needed core change goes to core first, then the
   pin moves here. `core-latest.yml` tests the newest core nightly; a red run is a fix here, not a gate.
+- Restores read GitHub Packages (`NuGet.config`, `.npmrc`) with the fleet token `WOD_PACKAGES_TOKEN`: locally export it in
+  the shell first (`export WOD_PACKAGES_TOKEN="$(security find-generic-password -a "$USER" -s WOD_PACKAGES_TOKEN -w)"`);
+  CI passes the org secret and Docker a build secret; the token never enters a file or an image layer.
 - Schema changes are `packages/Module/Migrations/{Postgres,Sqlite}/NNN-name/{Apply,Rollback}.sql` pairs, one per dialect
   with the same ordinal and name; never edit an applied one. The service runs on PostgreSQL; SQLite is the tests' speed lane.
 - `Files.Tests.Architecture` is the required architecture tier (zero I/O): kit naming rules over the package assemblies and

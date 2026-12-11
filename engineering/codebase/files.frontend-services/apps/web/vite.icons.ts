@@ -1,5 +1,5 @@
-import { fileKindVisuals, fileTypes, renderFileIconSvg, renderFileKindIconSvg } from '@wod-beta/fe-files/icons';
-import type { FileKind } from '@wod-beta/fe-files/contracts';
+import { fileKindVisuals, fileTypes, renderFileIconSvg, renderFileKindIconSvg } from '@wod-sdk-beta/fe-files/icons';
+import type { FileKind } from '@wod-sdk-beta/fe-files/contracts';
 import type { Plugin } from 'vite';
 
 /**

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { fileKindVisuals, fileTypeRows } from '@wod-beta/fe-files/icons';
+import { fileKindVisuals, fileTypeRows } from '@wod-sdk-beta/fe-files/icons';
 import { fileIconFiles } from '../vite.icons';
 
 describe('icon files', () => {

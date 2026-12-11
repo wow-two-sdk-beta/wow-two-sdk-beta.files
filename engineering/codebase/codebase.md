@@ -25,7 +25,7 @@ The code lives in `files.backend-services/` (.NET) and `files.frontend-services/
 
 ## Frontend
 
-A pnpm workspace: `packages/fe-files` (`@wod-beta/fe-files`, published: `./contracts`, `./icons`, `./kit`) and
+A pnpm workspace: `packages/fe-files` (`@wod-sdk-beta/fe-files`, published to GitHub Packages: `./contracts`, `./icons`, `./kit`) and
 `apps/web` (console at `/`, icon page at `/icons`, hosted pages; private). `fe-files/src/icons/FileTypeTable.ts` is
 generated from the be registry by `pnpm gen:file-types`. `apps/web/vite.icons.ts` writes every icon file
 (`icons/{ext}.svg`, `icons/kinds/{kind}.svg`) into the bundle and serves them in dev; `Files.Api/Icons` answers the

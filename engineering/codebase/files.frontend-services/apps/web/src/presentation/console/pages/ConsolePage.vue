@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { InertPill, Card } from '@wod-beta/fe/presentation/display';
-import { FileIcon } from '@wod-beta/fe-files/icons';
+import { InertPill, Card } from '@wod-sdk-beta/fe/presentation/display';
+import { FileIcon } from '@wod-sdk-beta/fe-files/icons';
 import { RouterLink } from 'vue-router';
 import { useSystemStatus } from '../../../application/system/UseSystemStatus';
 import brandMarkDark from '../assets/brand-mark-dark.svg?no-inline';

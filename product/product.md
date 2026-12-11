@@ -27,7 +27,7 @@
 
 | Form | Ships | Named consumer | State |
 |---|---|---|---|
-| 1 · library | `WoD.Sdk.Beta.Be.Files.Module` over core `Storage/` byte adapters, plus `@wod-beta/fe-files` | a product with files in its own bucket | planned |
+| 1 · library | `WoD.Sdk.Beta.Be.Files.Module` over core `Storage/` byte adapters, plus `@wod-sdk-beta/fe-files` | a product with files in its own bucket | planned |
 | 2 · self-hosted service | `…Files.Client` + the `files` image, `Single` tenancy | Ocharo's own instance, after its first tenant move | planned |
 | 3 · provided service | `…Files.Client` against the shared files host, `Shared` tenancy | WoD apps (Harvest, Events), Ocharo | planned |
 

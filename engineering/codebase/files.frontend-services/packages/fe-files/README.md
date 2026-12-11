@@ -1,4 +1,4 @@
-# @wod-beta/fe-files
+# @wod-sdk-beta/fe-files
 
 The Files domain's UI package:
 
@@ -7,12 +7,19 @@ The Files domain's UI package:
 - **Icons** — an icon for any file extension, from the be registry; usable without a Files instance.
 
 ```bash
-pnpm add @wod-beta/fe-files @wod-beta/fe vue
+pnpm add @wod-sdk-beta/fe-files @wod-sdk-beta/fe vue
+```
+
+The package lives on GitHub Packages, which reads need a `read:packages` token for. In the consumer's `.npmrc`:
+
+```ini
+@wod-sdk-beta:registry=https://npm.pkg.github.com
+//npm.pkg.github.com/:_authToken=${WOD_PACKAGES_TOKEN}
 ```
 
 ```ts
-import { FileIcon, fileTypeOf } from '@wod-beta/fe-files/icons';
-import { FilesRouteConstants, type FileModel } from '@wod-beta/fe-files/contracts';
+import { FileIcon, fileTypeOf } from '@wod-sdk-beta/fe-files/icons';
+import { FilesRouteConstants, type FileModel } from '@wod-sdk-beta/fe-files/contracts';
 ```
 
 | Export | Holds |

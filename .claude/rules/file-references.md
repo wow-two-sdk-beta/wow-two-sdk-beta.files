@@ -51,5 +51,5 @@
 ### `codebase/files.frontend-services/`
 | Project | What it is |
 |---|---|
-| `packages/fe-files` | `@wod-beta/fe-files`: contract mirror, `/icons` (generated type table, `FileIcon`) |
+| `packages/fe-files` | `@wod-sdk-beta/fe-files`: contract mirror, `/icons` (generated type table, `FileIcon`) |
 | `apps/web` | the console (`/`) and the icon page (`/icons`), served by `Files.Api` |

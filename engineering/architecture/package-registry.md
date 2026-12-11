@@ -22,7 +22,7 @@
 | `WoD.Sdk.Beta.Be.Files.Documents` | edge | Abstractions | PDFsharp, PdfPig; PDFium later | all | planned: moves from core `Media/Pdf` | Module (previews), products with PDF tools |
 | `WoD.Sdk.Beta.Be.Files.Video` | extension | Abstractions, core | the FFmpeg binary | 1, and the service | planned: P2 | Module (posters, probes) through a contract port |
 | `WoD.Sdk.Beta.Be.Files.Scanning` | extension | Abstractions, core | none (ClamAV over TCP) | 1, and the service | planned: P2 | Module through a contract port |
-| `@wod-beta/fe-files` | fe | peers `@wod-beta/fe` `>=0.0.n <0.1.0`, `vue` | none | all | contract mirror, icons | product frontends, `apps/web` |
+| `@wod-sdk-beta/fe-files` | fe | peers `@wod-sdk-beta/fe` `>=0.0.n <0.1.0`, `vue` | none | all | contract mirror, icons | product frontends, `apps/web` |
 
 - `fe-files` subpaths: `/contracts` (the TypeScript mirror), `/kit` (upload kit, previews, share UI), `/icons` (the
   file icon pack, usable without a Files instance).

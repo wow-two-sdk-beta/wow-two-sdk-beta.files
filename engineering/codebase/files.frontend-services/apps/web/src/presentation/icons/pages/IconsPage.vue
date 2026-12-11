@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue';
-import { FileIcon, fileTypes, type FileKind, type FileTypeInfo } from '@wod-beta/fe-files/icons';
+import { FileIcon, fileTypes, type FileKind, type FileTypeInfo } from '@wod-sdk-beta/fe-files/icons';
 
 /** Renders every registry type with its icon, grouped by kind, with a filter by extension or content type. */
 defineOptions({ name: 'IconsPage' });

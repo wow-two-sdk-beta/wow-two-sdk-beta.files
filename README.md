@@ -8,19 +8,22 @@ Files for every product — store, upload, transform, compress, share and serve 
 
 | Artifact | Registry | Line · tag | Install |
 |---|---|---|---|
-| `WoD.Sdk.Beta.Be.Files.Abstractions` — the contract | nuget.org | `10.y.z-beta` · `be-v*` | `dotnet add package WoD.Sdk.Beta.Be.Files.Abstractions --prerelease` |
-| `WoD.Sdk.Beta.Be.Files.Formats` — file-type registry, sniffing, safe names | nuget.org | `10.y.z-beta` · `be-v*` | `dotnet add package WoD.Sdk.Beta.Be.Files.Formats --prerelease` |
-| `WoD.Sdk.Beta.Be.Files.Module` — Form 1, in process | nuget.org | `10.y.z-beta` · `be-v*` | `dotnet add package WoD.Sdk.Beta.Be.Files.Module --prerelease` |
-| `WoD.Sdk.Beta.Be.Files.Client` — Forms 2 and 3, over HTTP | nuget.org | `10.y.z-beta` · `be-v*` | `dotnet add package WoD.Sdk.Beta.Be.Files.Client --prerelease` |
-| `WoD.Sdk.Beta.Be.Files.Server` — delivery and share routes, tenancy | nuget.org | `10.y.z-beta` · `be-v*` | `dotnet add package WoD.Sdk.Beta.Be.Files.Server --prerelease` |
-| `WoD.Sdk.Beta.Be.Files.Testing` — fake and conformance suite | nuget.org | `10.y.z-beta` · `be-v*` | `dotnet add package WoD.Sdk.Beta.Be.Files.Testing --prerelease` |
-| `@wod-beta/fe-files` — contract mirror, upload kit, share UI, `/icons` | npm | `0.0.z` · `fe-v*` | `pnpm add @wod-beta/fe-files` |
+| `WoD.Sdk.Beta.Be.Files.Abstractions` — the contract | GitHub Packages | `10.y.z-beta` · `be-v*` | `dotnet add package WoD.Sdk.Beta.Be.Files.Abstractions --prerelease` |
+| `WoD.Sdk.Beta.Be.Files.Formats` — file-type registry, sniffing, safe names | GitHub Packages | `10.y.z-beta` · `be-v*` | `dotnet add package WoD.Sdk.Beta.Be.Files.Formats --prerelease` |
+| `WoD.Sdk.Beta.Be.Files.Module` — Form 1, in process | GitHub Packages | `10.y.z-beta` · `be-v*` | `dotnet add package WoD.Sdk.Beta.Be.Files.Module --prerelease` |
+| `WoD.Sdk.Beta.Be.Files.Client` — Forms 2 and 3, over HTTP | GitHub Packages | `10.y.z-beta` · `be-v*` | `dotnet add package WoD.Sdk.Beta.Be.Files.Client --prerelease` |
+| `WoD.Sdk.Beta.Be.Files.Server` — delivery and share routes, tenancy | GitHub Packages | `10.y.z-beta` · `be-v*` | `dotnet add package WoD.Sdk.Beta.Be.Files.Server --prerelease` |
+| `WoD.Sdk.Beta.Be.Files.Testing` — fake and conformance suite | GitHub Packages | `10.y.z-beta` · `be-v*` | `dotnet add package WoD.Sdk.Beta.Be.Files.Testing --prerelease` |
+| `@wod-sdk-beta/fe-files` — contract mirror, upload kit, share UI, `/icons` | GitHub Packages (npm) | `0.0.z` · `fe-v*` | `pnpm add @wod-sdk-beta/fe-files` |
 | `fss` service image — roles `api`, `worker`, `delivery`; `Single` or `Shared` tenancy | GHCR | `X.Y.Z` · `v*` | `ghcr.io/wod-sdk-beta/wod-sdk-beta.files/fss`, deployed by Wheelhouse |
 
 Planned, each with its first code: `Files.Compression`, `Files.Images` and `Files.Documents` (moved from core
 `Media/`), `Files.Video`, `Files.Scanning` — `engineering/architecture/package-registry.md`.
 
-A product pins the family with one `FilesSdkVersion` property beside `BackendSdkVersion`.
+A product pins the family with one `FilesSdkVersion` property beside `BackendSdkVersion`. Both feeds need a `read:packages`
+token to read: map `@wod-sdk-beta:registry=https://npm.pkg.github.com` in `.npmrc` and the `wod-sdk-beta` source
+(`https://nuget.pkg.github.com/wod-sdk-beta/index.json`) in `NuGet.config`, as this repository does. The NuGet family
+is mirrored to nuget.org.
 
 ## Forms
 
