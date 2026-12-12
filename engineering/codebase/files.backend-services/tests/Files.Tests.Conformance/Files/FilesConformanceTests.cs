@@ -1,4 +1,5 @@
 using Files.Tests.Lanes;
+using WoD.Sdk.Beta.Be.Files.Testing.Fakes;
 using WoD.Sdk.Beta.Be.Files.Testing.Files;
 
 namespace Files.Tests.Conformance.Files;
@@ -34,6 +35,23 @@ public sealed class ClientFilesConformanceTests(ClientFilesFixture fixture) : Fi
     protected override FilesBrokerSet OtherTenant => fixture.OtherTenant;
 
     protected override TimeProvider Clock => fixture.Clock;
+}
+
+/// <summary>The in-memory fake the test kit ships: the same suite with no database and no service. Every case passes,
+/// including the two variant-free ones; the variant suite is not run against it, since the fake makes no variants.</summary>
+public sealed class InMemoryFilesConformanceTests : FilesBrokerConformance
+{
+    private readonly InMemoryFiles files = new();
+    private readonly FilesBrokerSet otherTenant;
+
+    public InMemoryFilesConformanceTests()
+    {
+        otherTenant = files.ForTenant("other-tenant").Brokers;
+    }
+
+    protected override FilesBrokerSet Brokers => files.Brokers;
+
+    protected override FilesBrokerSet OtherTenant => otherTenant;
 }
 
 /// <summary>Form 1: WebP variants through the in-process module over a SQLite file, a fresh tenant per test.</summary>

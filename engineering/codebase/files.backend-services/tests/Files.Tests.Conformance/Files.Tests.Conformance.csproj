@@ -8,7 +8,8 @@
     Conformance tier — the one Files suite (FilesBrokerConformance, shipped in the Testing package) run against every
     implementation: the in-process Module over SQLite and over PostgreSQL (the lane skips without Docker), and the
     Client against the service host (in process over SQLite, or a running image when CONFORMANCE_BASE_URL is set) by
-    two tenants' API keys. No Docker needed by default.
+    two tenants' API keys. No Docker needed by default. The test kit's in-memory fake runs the same suite with no
+    database at all (the variants suite does not: the fake makes no variants).
   -->
   <ItemGroup>
     <PackageReference Include="WoD.Sdk.Beta.Be.Testing.Data" />
